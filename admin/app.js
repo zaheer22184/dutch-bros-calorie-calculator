@@ -111,7 +111,7 @@ $("#login-form").addEventListener("submit", async (e) => {
     const data = await api("/api/login", {
       method: "POST",
       body: JSON.stringify({
-        username: $("#login-user").value.trim() || undefined,
+        username: $("#login-user").value.trim(),
         password: $("#login-pass").value,
       }),
     });

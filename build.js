@@ -19,6 +19,11 @@
  * time). The JSON already holds the exact strings as they appear in the
  * HTML (e.g. &amp; in <title>, raw & in og:title). Treat content JSON as
  * trusted input from the site owner / admin.
+ *
+ * SEO completeness (Nov 2026): every page carries a trimmed title (<=60
+ * chars) and description (<=160), a per-page image with alt text, a
+ * favicon, breadcrumbs + BreadcrumbList on guides, and an image sitemap.
+ * Verify output with the checks in README, never hand-edit dist/.
  */
 const fs = require("fs");
 const path = require("path");
@@ -74,6 +79,16 @@ function jsonLdBlock(faqSchema) {
     )
     .join(",\n");
   return `<script type="application/ld+json">\n{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[\n${qs}\n]}\n</script>\n`;
+}
+
+/** BreadcrumbList JSON-LD for guide pages (Home > guide). */
+function breadcrumbLd(page, site) {
+  if (page.type === "home" || !page.breadcrumb) return "";
+  const items = [
+    { "@type": "ListItem", position: 1, name: "Home", item: site.baseUrl + "/" },
+    { "@type": "ListItem", position: 2, name: page.breadcrumb, item: site.baseUrl + page.url },
+  ];
+  return `<script type="application/ld+json">\n{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":${JSON.stringify(items)}}\n</script>\n`;
 }
 
 function tableHtml(t) {
@@ -133,7 +148,22 @@ function renderPage(page, site, layout, cssByVariant, calculatorCard, calculator
   const nav = page.hasNav
     ? `<nav>${site.nav.map((n) => `<a href="${n.url}">${n.label}</a>`).join("")}</nav>\n`
     : "";
-  const groups = page.groups.map((g) => groupHtml(g, page, calculatorCard)).join("\n\n");
+  const breadcrumb =
+    page.type !== "home" && page.breadcrumb
+      ? `<nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><span aria-current="page">${page.breadcrumb}</span></nav>\n`
+      : "";
+  const groupParts = page.groups.map((g) => groupHtml(g, page, calculatorCard));
+  if (page.image) {
+    // Guides: image first (it is the page's LCP element, so load it eagerly).
+    // Home: image goes right after the calculator card, loaded lazily.
+    const eager = page.type !== "home";
+    const fig = `<figure><img src="${page.image.src}" alt="${page.image.alt}" width="1200" height="800" loading="${
+      eager ? "eager" : "lazy"
+    }"${eager ? ' fetchpriority="high"' : ""} decoding="async"></figure>`;
+    if (page.type === "home") groupParts.splice(1, 0, fig);
+    else groupParts.unshift(fig);
+  }
+  const groups = groupParts.join("\n\n");
   const footer =
     page.footerStyle === "home"
       ? `${site.siteName} &middot; Updated ${site.updated}`
@@ -153,6 +183,8 @@ function renderPage(page, site, layout, cssByVariant, calculatorCard, calculator
     "{{ADSENSE}}": adsense,
     "{{CSS}}": cssByVariant[page.css],
     "{{JSON_LD}}": jsonLdBlock(page.faqSchema),
+    "{{BREADCRUMB_LD}}": breadcrumbLd(page, site),
+    "{{BREADCRUMB}}": breadcrumb,
     "{{H1}}": page.h1,
     "{{INTRO}}": page.intro,
     "{{NAV}}": nav,
@@ -165,12 +197,16 @@ function renderPage(page, site, layout, cssByVariant, calculatorCard, calculator
 
 function sitemapXml(pages, site) {
   const urls = pages
-    .map(
-      (p) =>
-        `  <url>\n    <loc>${site.baseUrl}${p.url}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${Number(p.priority).toFixed(1)}</priority>\n  </url>`
-    )
+    .map((p) => {
+      let entry =
+        `  <url>\n    <loc>${site.baseUrl}${p.url}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n    <changefreq>${p.changefreq}</changefreq>\n    <priority>${Number(p.priority).toFixed(1)}</priority>`;
+      if (p.image) {
+        entry += `\n    <image:image>\n      <image:loc>${site.baseUrl}${p.image.src}</image:loc>\n      <image:title>${p.image.alt}</image:title>\n    </image:image>`;
+      }
+      return entry + `\n  </url>`;
+    })
     .join("\n");
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`;
 }
 
 /* ------------------------------------------------------------------ */
@@ -214,8 +250,10 @@ function main() {
 
   fs.writeFileSync(path.join(DIST_DIR, "sitemap.xml"), sitemapXml(pages, site));
   fs.copyFileSync(path.join(TEMPLATES_DIR, "robots.txt"), path.join(DIST_DIR, "robots.txt"));
-  fs.copyFileSync(path.join(STATIC_DIR, "og-image.jpg"), path.join(DIST_DIR, "og-image.jpg"));
-  fs.copyFileSync(path.join(STATIC_DIR, "404.html"), path.join(DIST_DIR, "404.html"));
+  // Every file in static/ ships as-is: page images, favicons, 404 page, og image.
+  for (const f of fs.readdirSync(STATIC_DIR)) {
+    fs.copyFileSync(path.join(STATIC_DIR, f), path.join(DIST_DIR, f));
+  }
 
   // Admin dashboard app (static files, copied verbatim — never linked from public pages).
   fs.cpSync(ADMIN_DIR, path.join(DIST_DIR, "admin"), { recursive: true });

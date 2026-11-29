@@ -2,26 +2,31 @@
   "slug": "low-calorie-drinks",
   "url": "/low-calorie-drinks/",
   "type": "guide",
-  "lastmod": "2026-11-29",
+  "lastmod": "2026-11-30",
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
-    "title": "Low Calorie Dutch Bros Drinks (2026) — The Lightest Orders, Ranked",
-    "description": "Low calorie Dutch Bros drinks ranked by calories: the lightest order is 5 calories. See the full low-calorie list, caffeine per drink, and how to order any drink lighter.",
+    "title": "Low Calorie Dutch Bros Drinks (2026): Lightest Orders",
+    "description": "Low calorie Dutch Bros drinks ranked by calories — the lightest order is 5 calories. See the full list, caffeine per drink, and how to order lighter.",
     "canonical": "https://dutchbroscaloriecalculators.com/low-calorie-drinks/",
     "ogTitle": "Low Calorie Dutch Bros Drinks (2026)",
     "ogDescription": "The lightest Dutch Bros order is 5 calories. See the full low-calorie list and how to order any drink lighter.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/low-calorie-drinks/",
-    "ogImage": "https://dutchbroscaloriecalculators.com/og-image.jpg",
-    "ogImageWidth": null,
-    "ogImageHeight": null,
+    "ogImage": "https://dutchbroscaloriecalculators.com/low-calorie-dutch-bros-drinks.jpg",
+    "ogImageWidth": "1200",
+    "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
     "twitterTitle": "Low Calorie Dutch Bros Drinks (2026)",
     "twitterDescription": "The lightest Dutch Bros order is 5 calories. See the full low-calorie list and how to order any drink lighter.",
-    "twitterImage": "https://dutchbroscaloriecalculators.com/og-image.jpg"
+    "twitterImage": "https://dutchbroscaloriecalculators.com/low-calorie-dutch-bros-drinks.jpg"
+  },
+  "image": {
+    "src": "/low-calorie-dutch-bros-drinks.jpg",
+    "alt": "Black iced Americano with ice cubes in a tall glass"
   },
   "h1": "Low Calorie Dutch Bros Drinks",
+  "breadcrumb": "Low Calorie Drinks",
   "intro": "The menu has more room here than its reputation suggests. The lightest Dutch Bros order is 5 calories — here is the full low-calorie list, ranked.",
   "hasNav": true,
   "groups": [

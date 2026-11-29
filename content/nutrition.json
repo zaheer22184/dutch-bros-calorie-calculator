@@ -2,26 +2,31 @@
   "slug": "nutrition",
   "url": "/nutrition/",
   "type": "guide",
-  "lastmod": "2026-11-29",
+  "lastmod": "2026-11-30",
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
-    "title": "Dutch Bros Nutrition Facts (2026) — Calories, Sugar, Caffeine &amp; Protein",
-    "description": "Dutch Bros nutrition facts by drink category: calories, sugar, caffeine and protein for every drink, read from official listings. Plus milk swaps, caffeine ranges and keto ordering.",
+    "title": "Dutch Bros Nutrition Facts (2026) — Calories &amp; Protein",
+    "description": "Dutch Bros nutrition facts by drink category: calories, sugar, caffeine and protein for every drink, from official listings. Plus milk swaps and keto ordering.",
     "canonical": "https://dutchbroscaloriecalculators.com/nutrition/",
     "ogTitle": "Dutch Bros Nutrition Facts (2026)",
     "ogDescription": "Calories, sugar, caffeine and protein for every Dutch Bros drink category, from official listings.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/nutrition/",
-    "ogImage": "https://dutchbroscaloriecalculators.com/og-image.jpg",
-    "ogImageWidth": null,
-    "ogImageHeight": null,
+    "ogImage": "https://dutchbroscaloriecalculators.com/dutch-bros-nutrition.jpg",
+    "ogImageWidth": "1200",
+    "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
     "twitterTitle": "Dutch Bros Nutrition Facts (2026)",
     "twitterDescription": "Calories, sugar, caffeine and protein for every Dutch Bros drink category, from official listings.",
-    "twitterImage": "https://dutchbroscaloriecalculators.com/og-image.jpg"
+    "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-nutrition.jpg"
+  },
+  "image": {
+    "src": "/dutch-bros-nutrition.jpg",
+    "alt": "Iced coffee drinks in clear cups arranged on a wooden table"
   },
   "h1": "Dutch Bros Nutrition Facts",
+  "breadcrumb": "Nutrition Facts",
   "intro": "Calories, sugar, caffeine and protein for every Dutch Bros drink category — read from the official listings, with hot and cold cup sizes kept separate.",
   "hasNav": true,
   "groups": [

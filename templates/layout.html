@@ -6,18 +6,22 @@
 <title>{{TITLE}}</title>
 <meta name="description" content="{{DESCRIPTION}}">
 <link rel="canonical" href="{{CANONICAL}}">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b4ea2">
 {{OG_TAGS}}
 {{TWITTER_TAGS}}
 {{ADSENSE}}<style>
 {{CSS}}
 </style>
-{{JSON_LD}}</head>
+{{JSON_LD}}{{BREADCRUMB_LD}}</head>
 <body>
 <header>
 <h1>{{H1}}</h1>
 <p>{{INTRO}}</p>
 </header>
-{{NAV}}<main>
+{{BREADCRUMB}}{{NAV}}<main>
 {{GROUPS}}
 
 <p class="disclaimer">{{DISCLAIMER}}</p>

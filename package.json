@@ -1,0 +1,1 @@
+{"description":"Dutch Bros calorie calculator — static site with a Git-backed admin dashboard","name":"dutch-bros-calorie-calculator","private":true,"scripts":{"build":"node build.js"},"version":"1.0.0"}

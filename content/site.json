@@ -1,0 +1,37 @@
+{
+  "siteName": "Dutch Bros Calorie Calculator",
+  "baseUrl": "https://dutchbroscaloriecalculators.com",
+  "updated": "November 2026",
+  "ogImage": "https://dutchbroscaloriecalculators.com/og-image.jpg",
+  "nav": [
+    {
+      "label": "Calorie Calculator",
+      "url": "/"
+    },
+    {
+      "label": "Sugar-Free",
+      "url": "/sugar-free/"
+    },
+    {
+      "label": "Low Calorie",
+      "url": "/low-calorie-drinks/"
+    },
+    {
+      "label": "Golden Eagle",
+      "url": "/golden-eagle-calories/"
+    },
+    {
+      "label": "Nutrition",
+      "url": "/nutrition/"
+    },
+    {
+      "label": "Soft Top",
+      "url": "/soft-top-calories/"
+    },
+    {
+      "label": "Protein Milk",
+      "url": "/protein-milk/"
+    }
+  ],
+  "adsense": ""
+}

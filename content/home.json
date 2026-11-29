@@ -1,0 +1,898 @@
+{
+  "slug": "home",
+  "url": "/",
+  "type": "home",
+  "lastmod": "2026-11-29",
+  "changefreq": "monthly",
+  "priority": 1.0,
+  "seo": {
+    "title": "Dutch Bros Calorie Calculator — Calories, Sugar, Caffeine &amp; Macros (2026)",
+    "description": "Dutch Bros calorie calculator: pick any drink and size to see exact calories, sugar, caffeine and protein. Based on Dutch Bros official nutrition listings (September 2026). Free, no sign-up.",
+    "canonical": "https://dutchbroscaloriecalculators.com/",
+    "ogTitle": "Dutch Bros Calorie Calculator (2026)",
+    "ogDescription": "Calories, sugar, caffeine and protein for every Dutch Bros drink, by size.",
+    "ogType": "website",
+    "ogUrl": "https://dutchbroscaloriecalculators.com/",
+    "ogImage": "https://dutchbroscaloriecalculators.com/og-image.jpg",
+    "ogImageWidth": "1200",
+    "ogImageHeight": "630",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Dutch Bros Calorie Calculator (2026)",
+    "twitterDescription": "Calories, sugar, caffeine and protein for every Dutch Bros drink, by size.",
+    "twitterImage": "https://dutchbroscaloriecalculators.com/og-image.jpg"
+  },
+  "h1": "Dutch Bros Calorie Calculator",
+  "intro": "Pick your drink and size to see exact calories, sugar, caffeine and protein — from Dutch Bros official nutrition listings (September 2026).",
+  "hasNav": false,
+  "groups": [
+    {
+      "calculator": true
+    },
+    {
+      "h2": "How the Dutch Bros calorie calculator works",
+      "blocks": [
+        {
+          "p": "<strong>Dutch Bros calorie calculator</strong> is simple: choose a category, pick your drink, then your size. The numbers update instantly. Every figure is the drink's standard build as Dutch Bros publishes it — the base recipe, before custom changes like a different milk or extra syrup."
+        },
+        {
+          "p": "Two things catch people out. First, hot and cold cups are different sizes: a large hot drink is 20 oz, but a large iced drink is 32 oz — 60% more liquid behind the same word. Second, most of the calories in a Dutch Fave come from syrup and cream, not the espresso. A plain small iced latte is 120 calories; a small Caramelizer is 330, with the same shot underneath."
+        }
+      ]
+    },
+    {
+      "h2": "Dutch Bros sizes: hot vs cold cups",
+      "blocks": [
+        {
+          "table": {
+            "headers": [
+              "Size",
+              "Hot cup",
+              "Iced / blended cup"
+            ],
+            "rows": [
+              [
+                "Kids",
+                "10 oz",
+                "10 oz"
+              ],
+              [
+                "Small",
+                "12 oz",
+                "16 oz"
+              ],
+              [
+                "Medium",
+                "16 oz",
+                "24 oz"
+              ],
+              [
+                "Large",
+                "20 oz",
+                "32 oz"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Lowest-calorie Dutch Bros drinks",
+      "blocks": [
+        {
+          "table": {
+            "headers": [
+              "Drink",
+              "Size",
+              "Calories"
+            ],
+            "rows": [
+              [
+                "Double Rainbro Zero Sugar Rebel",
+                "Small",
+                "5"
+              ],
+              [
+                "Americano",
+                "Small / Medium",
+                "10"
+              ],
+              [
+                "Double Rainbro Zero Sugar Rebel",
+                "Medium / Large",
+                "10"
+              ],
+              [
+                "Nitro Cold Brew",
+                "One size",
+                "20"
+              ],
+              [
+                "Americano",
+                "Large",
+                "20"
+              ],
+              [
+                "Tropical Myst",
+                "Small",
+                "70"
+              ],
+              [
+                "Iced Latte",
+                "Small",
+                "120"
+              ],
+              [
+                "Sweet Cream Cold Brew",
+                "Small",
+                "130"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Highest-sugar Dutch Bros drinks (large)",
+      "blocks": [
+        {
+          "table": {
+            "headers": [
+              "Drink",
+              "Calories",
+              "Sugar"
+            ],
+            "rows": [
+              [
+                "Chocolate Shake",
+                "900",
+                "169 g"
+              ],
+              [
+                "Golden Eagle Blended Freeze",
+                "970",
+                "143 g"
+              ],
+              [
+                "Strawberry Smoothie",
+                "610",
+                "138 g"
+              ],
+              [
+                "Caramelizer Blended Freeze",
+                "900",
+                "131 g"
+              ],
+              [
+                "Shark Attack Rebel",
+                "470",
+                "113 g"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "For reference, dietary guidance suggests keeping added sugar under about 50 g a day on a 2,000-calorie diet. A large Chocolate Shake is more than three days' worth in one cup."
+        }
+      ]
+    },
+    {
+      "h2": "How to order a lighter Dutch Bros drink",
+      "blocks": [
+        {
+          "p": "<strong>Sugar-free syrup, please.</strong> Every flavored syrup has a sugar-free version at no extra cost — the biggest single cut available. <strong>Swap the milk:</strong> almond milk is the lightest option; switching a breve drink to almond milk is usually the largest calorie cut on any espresso order. <strong>Half sweet</strong> roughly halves the syrup. <strong>Skip the Soft Top and drizzle</strong> — toppings sit outside the base recipe, so they add calories the chart never counted. And <strong>order a small instead of a medium</strong>: that alone saves 140 calories on a Caramelizer and 200 on a Freeze."
+        },
+        {
+          "p": "One trap: sugar-free does not mean low-calorie. A sugar-free breve with Soft Top still carries the fat from half-and-half. If calories are the goal, change the milk. If sugar is the goal, change the syrup. If both matter, change both and skip the topping."
+        }
+      ]
+    },
+    {
+      "h2": "Dutch Bros guides",
+      "blocks": [
+        {
+          "p": "More from the same verified numbers — every figure from Dutch Bros official listings (September 2026):"
+        },
+        {
+          "p": "<strong><a href=\"/sugar-free/\">Dutch Bros sugar free menu</a></strong> — every flavored syrup has a sugar-free version, free. <strong><a href=\"/low-calorie-drinks/\">Low calorie Dutch Bros drinks</a></strong> — the lightest order is 5 calories. <strong><a href=\"/golden-eagle-calories/\">Golden Eagle calories</a></strong> — 320 / 460 / 540 by size, plus the Freeze and Chai Breve. <strong><a href=\"/nutrition/\">Dutch Bros nutrition facts</a></strong> — the full menu by category, with caffeine ranges and milk swaps. <strong><a href=\"/soft-top-calories/\">Soft Top calories</a></strong> — why Dutch Bros publishes no figure for it. <strong><a href=\"/protein-milk/\">Dutch Bros protein milk</a></strong> — protein lattes with 11–27 g of protein."
+        }
+      ]
+    },
+    {
+      "faq": true
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the lowest-calorie drink at Dutch Bros?",
+      "a": "A small Double Rainbro Zero Sugar Rebel at 5 calories, with the Americano just behind at 10. Both deliver real caffeine for almost nothing."
+    },
+    {
+      "q": "Which drink gives the most caffeine for the fewest calories?",
+      "a": "Nitro cold brew, at 295 mg for 20 calories with no sugar. Nothing else on the menu comes close on that ratio."
+    },
+    {
+      "q": "How many calories are in a medium Rebel?",
+      "a": "It depends entirely on the build. A medium Shark Attack is 360 calories with 85 g of sugar, while a medium zero-sugar Rebel is 10 calories with none."
+    },
+    {
+      "q": "Does Dutch Bros charge extra for sugar-free syrup?",
+      "a": "No. Every flavored syrup has a sugar-free version at no additional cost, which makes it the cheapest change you can make to any drink."
+    },
+    {
+      "q": "Is Dutch Bros tea a low-calorie option?",
+      "a": "Not by default. A large hot green tea carries 240 calories and 60 g of sugar because it comes sweetened. Ordered unsweetened, it drops close to nothing."
+    },
+    {
+      "q": "Which Dutch Bros drink has the most sugar?",
+      "a": "Among drinks with published figures, a large Chocolate Shake at 169 g. A large Golden Eagle Freeze follows at 143 g, then a large Strawberry Smoothie at 138 g."
+    },
+    {
+      "q": "What can I order at Dutch Bros on keto?",
+      "a": "An Americano, nitro or black cold brew, a zero-sugar Rebel, or a breve latte built with sugar-free syrup. Skip lemonades, sodas, shakes, smoothies and Freezes."
+    },
+    {
+      "q": "Does Dutch Bros have oat milk and almond milk?",
+      "a": "Yes, plus coconut milk. Almond is the lightest of the three, while oat sits near 2% milk on calories with a few more carbs."
+    },
+    {
+      "q": "Is chai at Dutch Bros high in caffeine?",
+      "a": "No. Every chai carries 15, 25 or 35 mg depending on size, since the caffeine comes only from the chai concentrate rather than the flavoring."
+    },
+    {
+      "q": "Why do the calories in the app differ from what I read online?",
+      "a": "Usually because the online figure describes a different build, a different cup line, or an older menu. Hot and cold cups hold different volumes, which alone accounts for many of the discrepancies."
+    }
+  ],
+  "faqSchema": [
+    {
+      "q": "What is the lowest-calorie drink at Dutch Bros?",
+      "a": "A small Double Rainbro Zero Sugar Rebel at 5 calories, with the Americano just behind at 10 calories. Both deliver real caffeine for almost nothing."
+    },
+    {
+      "q": "Which drink gives the most caffeine for the fewest calories?",
+      "a": "Nitro cold brew, at 295 mg of caffeine for 20 calories with no sugar."
+    },
+    {
+      "q": "How many calories are in a medium Rebel?",
+      "a": "It depends on the build. A medium Shark Attack Rebel is 360 calories with 85 g of sugar, while a medium zero-sugar Rebel is 10 calories with no sugar."
+    },
+    {
+      "q": "Does Dutch Bros charge extra for sugar-free syrup?",
+      "a": "No. Every flavored syrup has a sugar-free version at no additional cost."
+    },
+    {
+      "q": "Which Dutch Bros drink has the most sugar?",
+      "a": "Among drinks with published figures, a large Chocolate Shake at 169 g of sugar, followed by a large Golden Eagle Blended Freeze at 143 g."
+    },
+    {
+      "q": "What can I order at Dutch Bros on keto?",
+      "a": "An Americano, nitro or black cold brew, a zero-sugar Rebel, or a breve latte built with sugar-free syrup. Skip lemonades, sodas, shakes, smoothies and Freezes."
+    }
+  ],
+  "faqHeading": "Frequently asked questions",
+  "disclaimer": "Disclaimer: This site is not affiliated with, endorsed by, or connected to Dutch Bros Coffee. Nutrition values are the standard (base) builds as published in Dutch Bros official listings, read in September 2026. Menus rotate and recipes change; values describe the base build only and do not reflect customizations. When a number really matters, check the Dutch Bros app. Some drinks (including the 911 and the standard Iced Mocha) have no published nutrition figures and are not listed here.",
+  "footerStyle": "home",
+  "css": "home",
+  "menu": [
+    {
+      "category": "Iced Coffee & Dutch Faves",
+      "drinks": [
+        {
+          "name": "Americano",
+          "cal": [
+            10,
+            10,
+            20
+          ],
+          "sugar": [
+            0,
+            0,
+            0
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Iced Latte",
+          "cal": [
+            120,
+            190,
+            230
+          ],
+          "sugar": [
+            11,
+            18,
+            21
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            8,
+            13,
+            16
+          ]
+        },
+        {
+          "name": "Annihilator",
+          "cal": [
+            170,
+            170,
+            180
+          ],
+          "sugar": [
+            23,
+            23,
+            23
+          ],
+          "caf": [
+            95,
+            170,
+            245
+          ],
+          "pro": [
+            2,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "Cocomo",
+          "cal": [
+            280,
+            420,
+            510
+          ],
+          "sugar": [
+            44,
+            61,
+            70
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            6,
+            11,
+            14
+          ]
+        },
+        {
+          "name": "Golden Eagle",
+          "cal": [
+            320,
+            460,
+            540
+          ],
+          "sugar": [
+            35,
+            39,
+            41
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            6,
+            10,
+            12
+          ]
+        },
+        {
+          "name": "Caramelizer",
+          "cal": [
+            330,
+            470,
+            560
+          ],
+          "sugar": [
+            43,
+            60,
+            69
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            6,
+            11,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Cold Brew & Nitro",
+      "drinks": [
+        {
+          "name": "Cold Brew",
+          "cal": [
+            170,
+            180,
+            180
+          ],
+          "sugar": [
+            23,
+            23,
+            23
+          ],
+          "caf": [
+            95,
+            170,
+            245
+          ],
+          "pro": null
+        },
+        {
+          "name": "Sweet Cream Cold Brew",
+          "cal": [
+            130,
+            140,
+            140
+          ],
+          "sugar": [
+            20,
+            20,
+            20
+          ],
+          "caf": [
+            130,
+            205,
+            285
+          ],
+          "pro": null
+        },
+        {
+          "name": "Nitro Cold Brew",
+          "sizes": [
+            "One size"
+          ],
+          "cal": [
+            20
+          ],
+          "sugar": [
+            0
+          ],
+          "caf": [
+            295
+          ],
+          "pro": null
+        }
+      ]
+    },
+    {
+      "category": "Hot Coffee",
+      "drinks": [
+        {
+          "name": "Vanilla Latte (hot)",
+          "cal": [
+            250,
+            320,
+            360
+          ],
+          "sugar": [
+            36,
+            43,
+            46
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            12,
+            17,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Rebel & Myst Energy",
+      "drinks": [
+        {
+          "name": "Double Rainbro Zero Sugar Rebel",
+          "cal": [
+            5,
+            10,
+            10
+          ],
+          "sugar": [
+            0,
+            0,
+            0
+          ],
+          "caf": [
+            55,
+            85,
+            115
+          ],
+          "pro": null
+        },
+        {
+          "name": "Tropical Myst",
+          "cal": [
+            70,
+            80,
+            150
+          ],
+          "sugar": [
+            17,
+            17,
+            34
+          ],
+          "caf": [
+            45,
+            95,
+            140
+          ],
+          "pro": null
+        },
+        {
+          "name": "Electric Berry Rebel",
+          "cal": [
+            260,
+            310,
+            450
+          ],
+          "sugar": [
+            60,
+            71,
+            104
+          ],
+          "caf": [
+            79,
+            114,
+            151
+          ],
+          "pro": null
+        },
+        {
+          "name": "Shark Attack Rebel",
+          "cal": [
+            300,
+            360,
+            470
+          ],
+          "sugar": [
+            71,
+            85,
+            113
+          ],
+          "caf": [
+            75,
+            115,
+            150
+          ],
+          "pro": null
+        }
+      ]
+    },
+    {
+      "category": "Chai (iced)",
+      "drinks": [
+        {
+          "name": "Horchata Chai Latte",
+          "cal": [
+            240,
+            320,
+            390
+          ],
+          "sugar": [
+            45,
+            59,
+            72
+          ],
+          "caf": [
+            15,
+            25,
+            35
+          ],
+          "pro": [
+            5,
+            7,
+            10
+          ]
+        },
+        {
+          "name": "Vanilla Chai Latte",
+          "cal": [
+            270,
+            350,
+            450
+          ],
+          "sugar": [
+            48,
+            62,
+            77
+          ],
+          "caf": [
+            15,
+            25,
+            35
+          ],
+          "pro": [
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "name": "White Chocolate Chai Latte",
+          "cal": [
+            310,
+            380,
+            480
+          ],
+          "sugar": [
+            52,
+            65,
+            80
+          ],
+          "caf": [
+            15,
+            25,
+            35
+          ],
+          "pro": [
+            5,
+            8,
+            10
+          ]
+        },
+        {
+          "name": "Golden Eagle Chai Breve",
+          "cal": [
+            330,
+            440,
+            550
+          ],
+          "sugar": [
+            51,
+            63,
+            76
+          ],
+          "caf": [
+            15,
+            25,
+            35
+          ],
+          "pro": [
+            4,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Hot Tea",
+      "drinks": [
+        {
+          "name": "Organic Green Tea (hot)",
+          "cal": [
+            80,
+            160,
+            240
+          ],
+          "sugar": [
+            20,
+            40,
+            60
+          ],
+          "caf": [
+            25,
+            35,
+            45
+          ],
+          "pro": null
+        }
+      ]
+    },
+    {
+      "category": "Blended Freezes",
+      "drinks": [
+        {
+          "name": "Caramelizer Blended Freeze",
+          "cal": [
+            500,
+            700,
+            900
+          ],
+          "sugar": [
+            75,
+            103,
+            131
+          ],
+          "caf": [
+            155,
+            250,
+            345
+          ],
+          "pro": [
+            12,
+            18,
+            24
+          ]
+        },
+        {
+          "name": "Golden Eagle Blended Freeze",
+          "cal": [
+            560,
+            760,
+            970
+          ],
+          "sugar": [
+            86,
+            114,
+            143
+          ],
+          "caf": [
+            180,
+            275,
+            370
+          ],
+          "pro": [
+            11,
+            17,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Shakes, Smoothies, Lemonade & Soda",
+      "drinks": [
+        {
+          "name": "Strawberry Sparkling Soda",
+          "cal": [
+            160,
+            240,
+            320
+          ],
+          "sugar": [
+            37,
+            56,
+            75
+          ],
+          "caf": [
+            0,
+            0,
+            0
+          ],
+          "pro": null
+        },
+        {
+          "name": "Tropical Lemonade",
+          "cal": [
+            180,
+            240,
+            290
+          ],
+          "sugar": [
+            44,
+            57,
+            69
+          ],
+          "caf": [
+            0,
+            0,
+            0
+          ],
+          "pro": null
+        },
+        {
+          "name": "Strawberry Smoothie",
+          "cal": [
+            300,
+            450,
+            610
+          ],
+          "sugar": [
+            69,
+            104,
+            138
+          ],
+          "caf": [
+            0,
+            0,
+            0
+          ],
+          "pro": null
+        },
+        {
+          "name": "Chocolate Shake",
+          "cal": [
+            450,
+            680,
+            900
+          ],
+          "sugar": [
+            85,
+            127,
+            169
+          ],
+          "caf": [
+            0,
+            0,
+            0
+          ],
+          "pro": null
+        }
+      ]
+    },
+    {
+      "category": "Protein Coffee",
+      "drinks": [
+        {
+          "name": "Vanilla Zero Sugar Added Protein Latte",
+          "cal": [
+            200,
+            290,
+            340
+          ],
+          "sugar": [
+            7,
+            13,
+            16
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            11,
+            21,
+            27
+          ]
+        },
+        {
+          "name": "Hopscotch Protein Latte",
+          "cal": [
+            260,
+            350,
+            400
+          ],
+          "sugar": [
+            37,
+            43,
+            46
+          ],
+          "caf": [
+            95,
+            95,
+            190
+          ],
+          "pro": [
+            13,
+            23,
+            29
+          ]
+        }
+      ]
+    }
+  ],
+  "sizes": [
+    "Small",
+    "Medium",
+    "Large"
+  ]
+}

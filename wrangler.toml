@@ -1,6 +1,5 @@
 name = "dutch-bros-calorie-calculator"
 compatibility_date = "2026-11-29"
 pages_build_output_dir = "dist"
-
-[build]
-command = "node build.js"
+# NOTE: no [build] section — wrangler 4.x rejects it for Pages projects.
+# The build runs as a separate step (node build.js) in .github/workflows/deploy.yml.

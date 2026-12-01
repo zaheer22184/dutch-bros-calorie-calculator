@@ -1,0 +1,5 @@
+# Redirects for URLs Google showed in results that do not exist on the site.
+# /dutch-bros-protein-milk-nutrition-facts/ got 1 impression in GSC (Dec 1, 2026)
+# at position 75 despite never existing — send it to the real protein-milk guide.
+/dutch-bros-protein-milk-nutrition-facts/ /protein-milk/ 301
+/dutch-bros-protein-milk-nutrition-facts /protein-milk/ 301

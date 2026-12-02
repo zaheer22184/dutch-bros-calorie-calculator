@@ -1,7 +1,7 @@
 {
   "siteName": "Dutch Bros Calorie Calculator",
   "baseUrl": "https://dutchbroscaloriecalculators.com",
-  "updated": "November 30, 2026",
+  "updated": "December 2, 2026",
   "ogImage": "https://dutchbroscaloriecalculators.com/og-image.jpg",
   "nav": [
     {
@@ -31,6 +31,18 @@
     {
       "label": "Protein Milk",
       "url": "/protein-milk/"
+    },
+    {
+      "label": "Sugar-Free Flavors",
+      "url": "/sugar-free-flavors/"
+    },
+    {
+      "label": "Caffeine",
+      "url": "/caffeine/"
+    },
+    {
+      "label": "Menu Calories",
+      "url": "/menu-calories/"
     }
   ],
   "adsense": ""

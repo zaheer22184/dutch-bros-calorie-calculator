@@ -1,5 +1,5 @@
-// Nutrition data: standard (base) builds from Dutch Bros official listings, read September 2026.
-// Arrays are [Small, Medium, Large] unless sizes says otherwise. Caffeine in mg, protein in g.
+// Nutrition data: standard (base) builds from the Dutch Bros official nutrition guide, October 30, 2026.
+// Arrays are [Small, Medium, Large] unless sizes says otherwise. Caffeine in mg, protein/carbs/fat in g.
 const MENU = __MENU__;
 const SIZES = ["Small","Medium","Large"];
 const catSel = document.getElementById("category");
@@ -56,6 +56,12 @@ function render() {
   const proHtml = d.pro
     ? `<div class="stat"><b>${d.pro[i]} g</b><span>Protein</span></div>`
     : `<div class="stat"><b>—</b><span>Protein n/a</span></div>`;
+  const carbHtml = d.carbs
+    ? `<div class="stat"><b>${d.carbs[i]} g</b><span>Carbs</span></div>`
+    : `<div class="stat"><b>—</b><span>Carbs n/a</span></div>`;
+  const fatHtml = d.fat
+    ? `<div class="stat"><b>${d.fat[i]} g</b><span>Fat</span></div>`
+    : `<div class="stat"><b>—</b><span>Fat n/a</span></div>`;
   resultBox.innerHTML =
     `<div class="big">${d.cal[i]} <small>calories</small></div>
      <div class="drink-name">${d.name} &middot; ${sizes[i]}</div>
@@ -63,6 +69,8 @@ function render() {
        <div class="stat"><b>${d.sugar[i]} g</b><span>Sugar</span></div>
        <div class="stat"><b>${d.caf[i]} mg</b><span>Caffeine</span></div>
        ${proHtml}
+       ${carbHtml}
+       ${fatHtml}
      </div>
      <p class="sugar-note">Sugar is about ${sugarPct}% of the ~50 g daily added-sugar guide (2,000-calorie diet). Values are the standard build; customizations change them.</p>`;
 }
@@ -70,21 +78,25 @@ function renderOrder() {
   if (!order.length) { orderBox.style.display = "none"; return; }
   orderBox.style.display = "block";
   orderItems.innerHTML = "";
-  let tCal = 0, tSugar = 0, tCaf = 0;
+  let tCal = 0, tSugar = 0, tCaf = 0, tCarbs = 0, tFat = 0, hasMacros = true;
   order.forEach((it, idx) => {
     tCal += it.cal; tSugar += it.sugar; tCaf += it.caf;
+    if (it.carbs == null || it.fat == null) { hasMacros = false; }
+    else { tCarbs += it.carbs; tFat += it.fat; }
     const row = document.createElement("div");
     row.className = "order-item";
     row.innerHTML = `<span>${it.name} &middot; ${it.size}</span><span>${it.cal} cal <button type="button" aria-label="Remove">&times;</button></span>`;
     row.querySelector("button").onclick = () => { order.splice(idx, 1); renderOrder(); };
     orderItems.appendChild(row);
   });
-  orderTotal.textContent = `${tCal} cal · ${tSugar} g sugar · ${tCaf} mg caffeine`;
+  orderTotal.textContent = `${tCal} cal · ${tSugar} g sugar · ${tCaf} mg caffeine` +
+    (hasMacros ? ` · ${tCarbs} g carbs · ${tFat} g fat` : ``);
 }
 document.getElementById("addBtn").onclick = () => {
   const d = currentDrink();
   const sizes = drinkSizes(d);
-  order.push({name: d.name, size: sizes[sizeIdx], cal: d.cal[sizeIdx], sugar: d.sugar[sizeIdx], caf: d.caf[sizeIdx]});
+  order.push({name: d.name, size: sizes[sizeIdx], cal: d.cal[sizeIdx], sugar: d.sugar[sizeIdx], caf: d.caf[sizeIdx],
+    carbs: d.carbs ? d.carbs[sizeIdx] : null, fat: d.fat ? d.fat[sizeIdx] : null});
   renderOrder();
 };
 document.getElementById("clearBtn").onclick = () => { order = []; renderOrder(); };

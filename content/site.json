@@ -1,7 +1,7 @@
 {
   "siteName": "Dutch Bros Calorie Calculator",
   "baseUrl": "https://dutchbroscaloriecalculators.com",
-  "updated": "December 2, 2026",
+  "updated": "December 5, 2026",
   "ogImage": "https://dutchbroscaloriecalculators.com/og-image.jpg",
   "nav": [
     {
@@ -43,7 +43,12 @@
     {
       "label": "Menu Calories",
       "url": "/menu-calories/"
+    },
+    {
+      "label": "Macros",
+      "url": "/macro-calculator/"
     }
   ],
-  "adsense": ""
+  "adsense": "",
+  "lastmod": "2026-12-05"
 }

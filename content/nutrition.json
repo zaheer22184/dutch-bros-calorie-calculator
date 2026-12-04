@@ -2,11 +2,11 @@
   "slug": "nutrition",
   "url": "/nutrition/",
   "type": "guide",
-  "lastmod": "2026-11-30",
+  "lastmod": "2026-12-05",
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
-    "title": "Dutch Bros Nutrition Facts (2026) — Calories &amp; Protein",
+    "title": "Dutch Bros Nutrition Facts (2026) \u2014 Calories &amp; Protein",
     "description": "Dutch Bros nutrition facts by drink category: calories, sugar, caffeine and protein for every drink, from official listings. Plus milk swaps and keto ordering.",
     "canonical": "https://dutchbroscaloriecalculators.com/nutrition/",
     "ogTitle": "Dutch Bros Nutrition Facts (2026)",
@@ -27,20 +27,20 @@
   },
   "h1": "Dutch Bros Nutrition Facts",
   "breadcrumb": "Nutrition Facts",
-  "intro": "Calories, sugar, caffeine and protein for every Dutch Bros drink category — read from the official listings, with hot and cold cup sizes kept separate.",
+  "intro": "Calories, sugar, caffeine and protein for every Dutch Bros drink category \u2014 read from the official listings, with hot and cold cup sizes kept separate.",
   "hasNav": true,
   "groups": [
     {
       "h2": "How Dutch Bros nutrition actually works",
       "blocks": [
         {
-          "p": "A Dutch Bros drink is assembled, not poured from a carton. Four things decide the final number, and three of them are yours to change: the base (espresso, cold brew, chai concentrate, Rebel, lemonade or shake mix), the syrup pumps (most of the sugar in coffee drinks), the milk (breve means half-and-half and heavily outweighs 2%), and the toppings — Soft Top, sweet cream, drizzle and whipped cream — which sit outside the base recipe entirely."
+          "p": "A Dutch Bros drink is assembled, not poured from a carton. Four things decide the final number, and three of them are yours to change: the base (espresso, cold brew, chai concentrate, Rebel, lemonade or shake mix), the syrup pumps (most of the sugar in coffee drinks), the milk (breve means half-and-half and heavily outweighs 2%), and the toppings \u2014 Soft Top, sweet cream, drizzle and whipped cream \u2014 which sit outside the base recipe entirely."
         },
         {
-          "p": "Every number below describes the base drink exactly as the menu defines it. The moment you ask for almond milk and no drizzle, the published figure stops applying — Dutch Bros states that nutrition facts do not reflect changes or additions to the base configuration."
+          "p": "Every number below describes the base drink exactly as the menu defines it. The moment you ask for almond milk and no drizzle, the published figure stops applying \u2014 Dutch Bros states that nutrition facts do not reflect changes or additions to the base configuration."
         },
         {
-          "p": "One more detail breaks most calorie charts online: hot and cold cups are different sizes. A large hot drink is 20 oz; a large iced drink is 32 oz — 60% more liquid behind the same word."
+          "p": "One more detail breaks most calorie charts online: hot and cold cups are different sizes. A large hot drink is 20 oz; a large iced drink is 32 oz \u2014 60% more liquid behind the same word."
         }
       ]
     },
@@ -66,46 +66,46 @@
             ],
             "rows": [
               [
-                "Americano",
+                "Americano (Iced)",
                 "10 / 10 / 20",
                 "0 g",
-                "95 / 95 / 190 mg",
+                "96 mg / 96 mg / 192 mg",
                 "1 g"
               ],
               [
-                "Iced Latte",
+                "Latte (Iced)",
                 "120 / 190 / 230",
-                "11 / 18 / 21 g",
-                "95 / 95 / 190 mg",
-                "8 / 13 / 16 g"
+                "11 g / 18 g / 21 g",
+                "95 mg / 95 mg / 190 mg",
+                "8 g / 13 g / 16 g"
               ],
               [
-                "Annihilator",
-                "170 / 170 / 180",
-                "23 g",
-                "95 / 170 / 245 mg",
-                "2 / 3 / 3 g"
+                "Annihilator (Iced)",
+                "280 / 420 / 500",
+                "26 g / 30 g / 32 g",
+                "96 mg / 96 mg / 192 mg",
+                "6 g / 10 g / 12 g"
               ],
               [
-                "Cocomo",
-                "280 / 420 / 510",
-                "44 / 61 / 70 g",
-                "95 / 95 / 190 mg",
-                "6 / 11 / 14 g"
+                "Cocomo (Iced)",
+                "250 / 370 / 440",
+                "42 g / 58 g / 66 g",
+                "95 mg / 95 mg / 190 mg",
+                "6 g / 11 g / 14 g"
               ],
               [
-                "Golden Eagle",
+                "Golden Eagle (Iced)",
                 "320 / 460 / 540",
-                "35 / 39 / 41 g",
-                "95 / 95 / 190 mg",
-                "6 / 10 / 12 g"
+                "35 g / 39 g / 41 g",
+                "95 mg / 95 mg / 190 mg",
+                "6 g / 10 g / 12 g"
               ],
               [
-                "Caramelizer",
-                "330 / 470 / 560",
-                "43 / 60 / 69 g",
-                "95 / 95 / 190 mg",
-                "6 / 11 / 14 g"
+                "Caramelizer (Iced)",
+                "280 / 400 / 470",
+                "42 g / 57 g / 65 g",
+                "95 mg / 95 mg / 190 mg",
+                "6 g / 11 g / 14 g"
               ]
             ]
           }
@@ -126,18 +126,18 @@
             "rows": [
               [
                 "Cold Brew",
-                "170 / 180 / 180",
-                "23 g",
-                "95 / 170 / 245 mg"
+                "10 / 15 / 20",
+                "0 g",
+                "151 mg / 226 mg / 301 mg"
               ],
               [
-                "Sweet Cream Cold Brew",
+                "Cold Brew w/ Sweet Cream",
                 "130 / 140 / 140",
                 "20 g",
-                "130 / 205 / 285 mg"
+                "130 mg / 205 mg / 285 mg"
               ],
               [
-                "Nitro Cold Brew",
+                "Nitro Cold Brew (Medium)",
                 "20",
                 "0 g",
                 "295 mg"
@@ -160,28 +160,28 @@
             ],
             "rows": [
               [
-                "Double Rainbro Zero Sugar Rebel",
-                "5 / 10 / 10",
+                "Zero Sugar Double Rainbro Rebel (Iced)",
+                "10 / 10 / 15",
                 "0 g",
-                "55 / 85 / 115 mg"
+                "80 mg / 115 mg / 150 mg"
               ],
               [
                 "Tropical Myst",
-                "70 / 80 / 150",
-                "17 / 17 / 34 g",
-                "45 / 95 / 140 mg"
+                "80 / 80 / 170",
+                "19 g / 20 g / 39 g",
+                "45 mg / 95 mg / 140 mg"
               ],
               [
-                "Electric Berry Rebel",
-                "260 / 310 / 450",
-                "60 / 71 / 104 g",
-                "79 / 114 / 151 mg"
+                "Electric Berry Rebel (Iced)",
+                "190 / 240 / 380",
+                "47 g / 58 g / 91 g",
+                "76 mg / 114 mg / 151 mg"
               ],
               [
-                "Shark Attack Rebel",
-                "300 / 360 / 470",
-                "71 / 85 / 113 g",
-                "75 / 115 / 150 mg"
+                "Shark Attack Rebel (Iced)",
+                "270 / 320 / 460",
+                "66 g / 77 g / 111 g",
+                "76 mg / 114 mg / 151 mg"
               ]
             ]
           }
@@ -202,32 +202,32 @@
             ],
             "rows": [
               [
-                "Horchata Chai Latte",
+                "Horchata Chai (Iced)",
                 "240 / 320 / 390",
-                "45 / 59 / 72 g",
-                "15 / 25 / 35 mg",
-                "5 / 7 / 10 g"
+                "45 g / 59 g / 72 g",
+                "15 mg / 25 mg / 35 mg",
+                "5 g / 7 g / 10 g"
               ],
               [
-                "Vanilla Chai Latte",
+                "Vanilla Chai (Iced)",
                 "270 / 350 / 450",
-                "48 / 62 / 77 g",
-                "15 / 25 / 35 mg",
-                "4 / 7 / 9 g"
+                "48 g / 62 g / 77 g",
+                "15 mg / 25 mg / 35 mg",
+                "4 g / 7 g / 9 g"
               ],
               [
-                "White Chocolate Chai Latte",
-                "310 / 380 / 480",
-                "52 / 65 / 80 g",
-                "15 / 25 / 35 mg",
-                "5 / 8 / 10 g"
+                "White Chocolate Chai (Iced)",
+                "250 / 320 / 400",
+                "47 g / 61 g / 75 g",
+                "15 mg / 25 mg / 35 mg",
+                "5 g / 8 g / 10 g"
               ],
               [
-                "Golden Eagle Chai Breve",
+                "Golden Eagle Chai (Iced)",
                 "330 / 440 / 550",
-                "51 / 63 / 76 g",
-                "15 / 25 / 35 mg",
-                "4 / 6 / 8 g"
+                "51 g / 63 g / 76 g",
+                "15 mg / 25 mg / 35 mg",
+                "4 g / 6 g / 8 g"
               ]
             ]
           }
@@ -248,18 +248,18 @@
             ],
             "rows": [
               [
-                "Caramelizer Blended Freeze",
+                "Caramelizer (Blended)",
                 "500 / 700 / 900",
-                "75 / 103 / 131 g",
-                "155 / 250 / 345 mg",
-                "12 / 18 / 24 g"
+                "75 g / 103 g / 131 g",
+                "155 mg / 250 mg / 345 mg",
+                "12 g / 18 g / 24 g"
               ],
               [
-                "Golden Eagle Blended Freeze",
-                "560 / 760 / 970",
-                "86 / 114 / 143 g",
-                "180 / 275 / 370 mg",
-                "11 / 17 / 23 g"
+                "Golden Eagle (Blended)",
+                "500 / 700 / 900",
+                "82 g / 110 g / 138 g",
+                "180 mg / 275 mg / 370 mg",
+                "11 g / 17 g / 23 g"
               ]
             ]
           }
@@ -279,27 +279,27 @@
             ],
             "rows": [
               [
-                "Strawberry Sparkling Soda",
-                "160 / 240 / 320",
-                "37 / 56 / 75 g",
+                "Strawberry Soda",
+                "160 (Kids: 80) / 240 / 320",
+                "37 g (Kids: 19 g) / 56 g / 75 g",
                 "0 mg"
               ],
               [
-                "Tropical Lemonade",
+                "Tropical Lemonade (Iced)",
                 "180 / 240 / 290",
-                "44 / 57 / 69 g",
+                "44 g / 57 g / 69 g",
                 "0 mg"
               ],
               [
                 "Strawberry Smoothie",
-                "300 / 450 / 610",
-                "69 / 104 / 138 g",
+                "300 (Kids: 190) / 450 / 610",
+                "69 g (Kids: 43 g) / 104 g / 138 g",
                 "0 mg"
               ],
               [
                 "Chocolate Shake",
-                "450 / 680 / 900",
-                "85 / 127 / 169 g",
+                "450 (Kids: 270) / 680 / 900",
+                "85 g (Kids: 49 g) / 127 g / 169 g",
                 "0 mg"
               ]
             ]
@@ -319,27 +319,27 @@
             "rows": [
               [
                 "Chai",
-                "15 to 35 mg"
+                "15 to 45 mg"
               ],
               [
                 "Hot tea",
-                "25 to 45 mg"
+                "0 to 100 mg"
               ],
               [
                 "Myst",
-                "45 to 140 mg"
+                "45 to 141 mg"
               ],
               [
                 "Rebel energy",
-                "55 to 151 mg"
+                "75 to 151 mg"
               ],
               [
                 "Espresso drinks",
-                "95 to 190 mg"
+                "55 to 320 mg"
               ],
               [
                 "Cold brew",
-                "95 to 285 mg"
+                "130 to 301 mg"
               ],
               [
                 "Nitro cold brew",
@@ -347,7 +347,7 @@
               ],
               [
                 "Blended Freeze",
-                "155 to 370 mg"
+                "55 to 440 mg"
               ],
               [
                 "Shakes, smoothies, lemonade, soda",
@@ -357,7 +357,7 @@
           }
         },
         {
-          "p": "The energy drinks are not the strongest thing on the menu — a large Sweet Cream Cold Brew carries 285 mg against a large Rebel at 150 mg. The strongest drink overall is a large Golden Eagle Blended Freeze at 370 mg, and it arrives with 143 g of sugar attached."
+          "p": "The energy drinks are not the strongest thing on the menu \u2014 a large Cold Brew carries 301 mg against a large Rebel at 151 mg. The strongest drink overall is a large 911 Freeze at 440 mg, and it arrives with 124 g of sugar attached."
         }
       ]
     },
@@ -365,7 +365,7 @@
       "h2": "Sugar in Dutch Bros drinks",
       "blocks": [
         {
-          "p": "Sugar is the number that surprises people most, because flavor at Dutch Bros is delivered through syrup, and syrup is sugar. Dietary guidance suggests keeping added sugar under about 50 g a day on a 2,000-calorie diet. Measured against that, a large Chocolate Shake is more than three days' worth in one cup, and a large Golden Eagle Freeze is close to three. The <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> exists precisely for the days you would rather not — every flavored syrup has a sugar-free version at no extra cost."
+          "p": "Sugar is the number that surprises people most, because flavor at Dutch Bros is delivered through syrup, and syrup is sugar. Dietary guidance suggests keeping added sugar under about 50 g a day on a 2,000-calorie diet. Measured against that, a large Sprinkle Cookie Shake is more than three and a half days\u2019 worth in one cup (185 g), and a large Chocolate Shake is more than three. The <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> exists precisely for the days you would rather not \u2014 every flavored syrup has a sugar-free version at no extra cost."
         }
       ]
     },
@@ -412,10 +412,10 @@
       ]
     },
     {
-      "h2": "Drinks with no published nutrition",
+      "h2": "Secret-menu and custom drinks",
       "blocks": [
         {
-          "p": "Dutch Bros does not publish nutrition for every item. Several drinks, including the 911 and the standard Iced Mocha, currently show \"nutrition information is not available for this item\" on their own menu pages. Secret-menu builds and custom combinations have no published figures at all. Any site showing exact numbers for those drinks is estimating rather than reporting — for anything custom, the Dutch Bros app shows nutrition as you build the drink."
+          "p": "Dutch Bros publishes nutrition for nearly the whole menu in its October 30, 2026 guide \u2014 including the 911 (290 mg of caffeine) and the standard Mocha. Secret-menu builds and custom combinations have no published figures at all. Any site showing exact numbers for those drinks is estimating rather than reporting \u2014 for anything custom, the Dutch Bros app shows nutrition as you build the drink."
         }
       ]
     },
@@ -426,11 +426,11 @@
   "faq": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "A small Double Rainbro Zero Sugar Rebel at 5 calories, with the Americano just behind at 10. Both deliver real caffeine for almost nothing."
+      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10."
     },
     {
       "q": "Which Dutch Bros drink has the most sugar?",
-      "a": "Among drinks with published figures, a large Chocolate Shake at 169 g. A large Golden Eagle Freeze follows at 143 g, then a large Strawberry Smoothie at 138 g."
+      "a": "A large Sprinkle Cookie Shake at 185 g. A large Birthday Cake Shake and a large White Chocolate Shake follow at 174 g each."
     },
     {
       "q": "What can I order at Dutch Bros on keto?",
@@ -442,17 +442,17 @@
     },
     {
       "q": "Is chai at Dutch Bros high in caffeine?",
-      "a": "No. Every chai carries 15, 25 or 35 mg depending on size, since the caffeine comes only from the chai concentrate rather than the flavoring."
+      "a": "No. Chai is low in caffeine \u2014 15 to 45 mg depending on size and flavor. A plain iced chai is 20 mg at small, 25 at medium and 35 at large, and a hot chai runs 25 to 45 mg."
     }
   ],
   "faqSchema": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "A small Double Rainbro Zero Sugar Rebel at 5 calories, with the Americano just behind at 10 calories."
+      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10 calories."
     },
     {
       "q": "Which Dutch Bros drink has the most sugar?",
-      "a": "Among drinks with published figures, a large Chocolate Shake at 169 g of sugar, followed by a large Golden Eagle Blended Freeze at 143 g."
+      "a": "A large Sprinkle Cookie Shake at 185 g of sugar, followed by a large Birthday Cake Shake and a large White Chocolate Shake at 174 g each."
     },
     {
       "q": "What can I order at Dutch Bros on keto?",
@@ -464,7 +464,7 @@
     }
   ],
   "faqHeading": "Frequently asked questions",
-  "disclaimer": "Disclaimer: This site is not affiliated with, endorsed by, or connected to Dutch Bros Coffee. Nutrition values are the standard (base) builds as published in Dutch Bros official listings, read in September 2026. Menus rotate and recipes change; values describe the base build only and do not reflect customizations. When a number really matters, check the Dutch Bros app. Some drinks (including the 911 and the standard Iced Mocha) have no published nutrition figures and are not listed here.",
+  "disclaimer": "Disclaimer: This site is not affiliated with, endorsed by, or connected to Dutch Bros Coffee. Nutrition values are the standard (base) builds as published in Dutch Bros official listings, in the official nutrition guide dated October 30, 2026. Menus rotate and recipes change; values describe the base build only and do not reflect customizations. When a number really matters, check the Dutch Bros app.",
   "footerStyle": "guide",
   "css": "guide"
 }

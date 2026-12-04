@@ -1,0 +1,323 @@
+{
+  "slug": "macro-calculator",
+  "title": "Macro Calculator",
+  "breadcrumb": "Macro Calculator",
+  "css": "guide-callout",
+  "priority": 0.8,
+  "hasNav": true,
+  "lastmod": "2026-12-05",
+  "seo": {
+    "title": "Dutch Bros Macro Calculator (2026) \u2014 Protein, Carbs & Fat",
+    "description": "Dutch Bros macros by drink and size: protein, carbs and fat for the full menu, from the official October 2026 guide.",
+    "ogTitle": "Dutch Bros Macro Calculator (2026) \u2014 Protein, Carbs & Fat",
+    "ogDescription": "Dutch Bros macros by drink and size: protein, carbs and fat for the full menu, from the official October 2026 guide.",
+    "twitterTitle": "Dutch Bros Macro Calculator (2026) \u2014 Protein, Carbs & Fat",
+    "twitterDescription": "Dutch Bros macros by drink and size: protein, carbs and fat for the full menu, from the official October 2026 guide.",
+    "canonical": "https://dutchbroscaloriecalculators.com/macro-calculator/",
+    "ogType": "website",
+    "ogUrl": "https://dutchbroscaloriecalculators.com/macro-calculator/",
+    "ogImage": "https://dutchbroscaloriecalculators.com/dutch-bros-macro-calculator.jpg",
+    "ogImageWidth": 1200,
+    "ogImageHeight": 800,
+    "twitterCard": "summary_large_image",
+    "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-macro-calculator.jpg"
+  },
+  "intro": "Dutch Bros now publishes protein, carbs and fat for every drink \u2014 so the calculator on the <a href=\"/\">homepage</a> shows macros alongside calories, sugar and caffeine. This page ranks the menu by macros: the highest-protein drinks, the lowest-carb orders, and how the Dutch Faves actually break down.",
+  "disclaimer": "Figures are the standard builds as published in the Dutch Bros official nutrition guide (October 30, 2026). Toppings such as Soft Top and whipped cream are not included in the base recipe. When a number really matters, check the Dutch Bros app.",
+  "groups": [
+    {
+      "h2": "Highest-protein Dutch Bros drinks",
+      "blocks": [
+        {
+          "p": "Protein at Dutch Bros comes almost entirely from the milk and the protein milk \u2014 so the protein drinks lead the list, and everything else trails a long way behind. Here are the top eight by protein, with the full macro split:"
+        },
+        {
+          "table": {
+            "headers": [
+              "Drink (size)",
+              "Protein",
+              "Calories",
+              "Sugar",
+              "Carbs",
+              "Fat"
+            ],
+            "rows": [
+              [
+                "Protein Latte (Hot), Large",
+                "42 g",
+                "360 cal",
+                "25 g",
+                "27 g",
+                "10 g"
+              ],
+              [
+                "Vanilla Zero Sugar Added Protein Latte (Hot), Large",
+                "39 g",
+                "340 cal",
+                "23 g",
+                "25 g",
+                "9 g"
+              ],
+              [
+                "Vanilla Protein Latte (Hot), Large",
+                "39 g",
+                "420 cal",
+                "43 g",
+                "45 g",
+                "9 g"
+              ],
+              [
+                "Golden Eagle Protein Latte (Hot), Large",
+                "39 g",
+                "470 cal",
+                "53 g",
+                "57 g",
+                "9 g"
+              ],
+              [
+                "Hopscotch Protein Mocha (Hot), Large",
+                "39 g",
+                "480 cal",
+                "52 g",
+                "60 g",
+                "9 g"
+              ],
+              [
+                "Hopscotch Protein Latte (Hot), Large",
+                "39 g",
+                "490 cal",
+                "53 g",
+                "60 g",
+                "9 g"
+              ],
+              [
+                "Hopscotch Zero Sugar Added Protein Latte (Hot), Large",
+                "37 g",
+                "430 cal",
+                "22 g",
+                "49 g",
+                "12 g"
+              ],
+              [
+                "Hopscotch Zero Sugar Added Protein Mocha (Hot), Large",
+                "37 g",
+                "440 cal",
+                "22 g",
+                "53 g",
+                "11 g"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The highest absolute protein on the menu is the large hot Protein Latte at 42 g. But the best ratio is the medium iced Protein Latte: 26 g of protein for 220 calories and only 15 g of sugar."
+        }
+      ]
+    },
+    {
+      "h2": "Lowest-carb Dutch Bros drinks",
+      "blocks": [
+        {
+          "p": "Carbs track sugar almost exactly on this menu \u2014 so the lowest-carb orders are the same drinks as the lowest-calorie ones. Plain tea and black coffee are effectively carb-free:"
+        },
+        {
+          "table": {
+            "headers": [
+              "Drink (size)",
+              "Carbs",
+              "Calories",
+              "Sugar",
+              "Protein",
+              "Fat"
+            ],
+            "rows": [
+              [
+                "Zero Sugar Strawberry Rebel (Blended), Small",
+                "1 g",
+                "5 cal",
+                "0 g",
+                "1 g",
+                "0 g"
+              ],
+              [
+                "Zero Sugar Tigers Blood Rebel (Blended), Small",
+                "1 g",
+                "5 cal",
+                "0 g",
+                "1 g",
+                "0 g"
+              ],
+              [
+                "Zero Sugar Strawberry Rebel (Iced), Small",
+                "1 g",
+                "10 cal",
+                "0 g",
+                "1 g",
+                "0 g"
+              ],
+              [
+                "Zero Sugar Tigers Blood Rebel (Iced), Small",
+                "1 g",
+                "10 cal",
+                "0 g",
+                "1 g",
+                "0 g"
+              ],
+              [
+                "Zero Sugar Strawberry Rebel (Blended), Medium",
+                "1 g",
+                "10 cal",
+                "0 g",
+                "1 g",
+                "0 g"
+              ],
+              [
+                "White Coffee Espresso, Dub Shot",
+                "1 g",
+                "10 cal",
+                "1 g",
+                "0 g",
+                "0 g"
+              ],
+              [
+                "Zero Sugar Double Rainbro Rebel (Blended), Small",
+                "2 g",
+                "5 cal",
+                "0 g",
+                "1 g",
+                "0 g"
+              ],
+              [
+                "Zero Sugar Peach Vanilla Rebel (Blended), Small",
+                "2 g",
+                "5 cal",
+                "0 g",
+                "1 g",
+                "0 g"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The moment syrup, chocolate or a sweet cream enters the build, carbs jump: a small Caramelizer carries 50 g of carbs, and a large Golden Eagle Freeze carries 148 g."
+        }
+      ]
+    },
+    {
+      "h2": "How Dutch Bros macros work",
+      "blocks": [
+        {
+          "p": "Three things decide a drink\u2019s macros. The <strong>milk</strong> sets the protein and fat: breve (half-and-half) is the richest, whole milk sits in the middle, and almond or oat milk is the lightest. The <strong>syrup and sauce</strong> set the carbs and sugar \u2014 a large freeze can carry more than 150 g of carbs from syrup and ice cream base alone. And the <strong>protein milk</strong> adds protein without adding much sugar: the medium iced Protein Latte carries 26 g of protein for 220 calories, against 16 g for a plain iced latte at 230."
+        },
+        {
+          "p": "The calculator on the <a href=\"/\">homepage</a> now shows carbs and fat for every drink and size, and adds them into your order total \u2014 so you can build a whole order and see the macros before you drive to the window."
+        }
+      ]
+    },
+    {
+      "callout": "<strong>Best protein-per-calorie on the menu:</strong> the medium iced Protein Latte \u2014 26 g of protein for 220 calories and 15 g of sugar. No other drink comes close."
+    },
+    {
+      "h2": "Golden Eagle macros, by size",
+      "blocks": [
+        {
+          "p": "The Golden Eagle is the most-searched Dutch Fave, so here is its full macro split, iced, by size:"
+        },
+        {
+          "table": {
+            "headers": [
+              "Size",
+              "Calories",
+              "Protein",
+              "Carbs",
+              "Fat",
+              "Sugar",
+              "Caffeine"
+            ],
+            "rows": [
+              [
+                "Small",
+                "320",
+                "6 g",
+                "39 g",
+                "15 g",
+                "35 g",
+                "95 mg"
+              ],
+              [
+                "Medium",
+                "460",
+                "10 g",
+                "43 g",
+                "27 g",
+                "39 g",
+                "95 mg"
+              ],
+              [
+                "Large",
+                "540",
+                "12 g",
+                "46 g",
+                "34 g",
+                "41 g",
+                "190 mg"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The protein rises slowly with size while the fat climbs faster \u2014 the large carries more than twice the fat of the small, for only about 70 percent more calories."
+        }
+      ]
+    },
+    {
+      "h2": "Frequently asked questions",
+      "blocks": [],
+      "faq": true
+    }
+  ],
+  "faqSchema": [
+    {
+      "q": "How much protein is in a Dutch Bros protein latte?",
+      "a": "The Protein Latte carries 16 g of protein at small iced, 26 g at medium and 32 g at large; hot builds run higher, up to 42 g at large. The Vanilla Zero Sugar Added Protein Latte carries 13 / 23 / 29 g iced by size."
+    },
+    {
+      "q": "What is the highest-protein drink at Dutch Bros?",
+      "a": "The large hot Protein Latte at 42 g of protein. The best ratio is the medium iced Protein Latte: 26 g of protein for 220 calories and only 15 g of sugar."
+    },
+    {
+      "q": "What are the macros in a Golden Eagle?",
+      "a": "Iced, by size: small is 320 calories with 6 g of protein, 39 g of carbs and 15 g of fat; medium is 460 calories with 10 g of protein, 43 g of carbs and 27 g of fat; large is 540 calories with 12 g of protein, 46 g of carbs and 34 g of fat."
+    }
+  ],
+  "type": "guide",
+  "url": "/macro-calculator/",
+  "h1": "Dutch Bros Macro Calculator \u2014 Protein, Carbs & Fat",
+  "changefreq": "monthly",
+  "footerStyle": "guide",
+  "faqHeading": "Frequently asked questions",
+  "image": {
+    "alt": "Iced protein coffee with milk layers in a tall glass next to a small bowl of nuts",
+    "src": "/dutch-bros-macro-calculator.jpg"
+  },
+  "imageWidth": 1200,
+  "imageHeight": 800,
+  "faq": [
+    {
+      "q": "How much protein is in a Dutch Bros protein latte?",
+      "a": "The Protein Latte carries 16 g of protein at small iced, 26 g at medium and 32 g at large; hot builds run higher, up to 42 g at large. The Vanilla Zero Sugar Added Protein Latte carries 13 / 23 / 29 g iced by size."
+    },
+    {
+      "q": "What is the highest-protein drink at Dutch Bros?",
+      "a": "The large hot Protein Latte at 42 g of protein. The best ratio is the medium iced Protein Latte: 26 g of protein for 220 calories and only 15 g of sugar."
+    },
+    {
+      "q": "What are the macros in a Golden Eagle?",
+      "a": "Iced, by size: small is 320 calories with 6 g of protein, 39 g of carbs and 15 g of fat; medium is 460 calories with 10 g of protein, 43 g of carbs and 27 g of fat; large is 540 calories with 12 g of protein, 46 g of carbs and 34 g of fat."
+    },
+    {
+      "q": "Does Dutch Bros publish carbs and fat?",
+      "a": "Yes \u2014 the official nutrition guide dated October 30, 2026 lists calories, fat, carbs, sugar, protein and caffeine for every drink, and the calculator on this site shows them all."
+    }
+  ]
+}

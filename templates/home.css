@@ -16,7 +16,7 @@ select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;f
 .result .big{font-size:56px;font-weight:800;line-height:1;color:var(--blue-dark)}
 .result .big small{font-size:18px;font-weight:600;color:var(--muted)}
 .result .drink-name{font-weight:700;font-size:18px;margin-top:4px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:10px;margin-top:14px}
 .stat{background:var(--sky);border-radius:10px;padding:10px 6px}
 .stat b{display:block;font-size:20px;color:var(--blue-dark)}
 .stat span{font-size:13px;color:var(--muted)}
@@ -42,6 +42,6 @@ tr td:first-child{font-weight:600}
 .disclaimer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:36px;padding-top:14px}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:0 16px 32px}
 .badge{display:inline-block;background:var(--green);color:#fff;font-size:12px;font-weight:700;border-radius:20px;padding:3px 10px;margin-bottom:8px}
-@media(max-width:520px){.stats{grid-template-columns:repeat(3,1fr)}.result .big{font-size:46px}}
+@media(max-width:520px){.stats{grid-template-columns:repeat(auto-fit,minmax(80px,1fr))}.result .big{font-size:46px}}
 figure{margin:24px 0 8px}
 figure img{max-width:100%;height:auto;border-radius:12px;display:block}

@@ -60,7 +60,11 @@ function menuLiteral(menu) {
         if (d.sizes) s += `, sizes:${JSON.stringify(d.sizes)}`;
         s += `, cal:[${d.cal.join(",")}], sugar:[${d.sugar.join(",")}], caf:[${d.caf.join(",")}], pro:${
           d.pro === null ? "null" : "[" + d.pro.join(",") + "]"
-        }}`;
+        }`;
+        // carbs/fat are emitted only when present (admin-added drinks lack them)
+        if (d.carbs) s += `, carbs:[${d.carbs.join(",")}]`;
+        if (d.fat) s += `, fat:[${d.fat.join(",")}]`;
+        s += `}`;
         return "    " + s;
       })
       .join(",\n");

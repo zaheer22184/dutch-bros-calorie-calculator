@@ -1,5 +1,13 @@
 <section class="card" aria-label="Calorie calculator">
 <span class="badge">FREE &middot; NO SIGN-UP</span>
+<label for="drinkSearch">Search all 305 drinks</label>
+<input id="drinkSearch" type="search" placeholder="Try &ldquo;golden eagle&rdquo;, &ldquo;911&rdquo;, &ldquo;rebel&rdquo;&hellip;" autocomplete="off">
+<div class="chips" aria-label="Popular drinks">
+<span class="chips-label">Popular:</span>
+<button class="chip" type="button" data-drink="Golden Eagle (Iced)">Golden Eagle</button>
+<button class="chip" type="button" data-drink="911 (Iced)">911</button>
+<button class="chip" type="button" data-drink="Annihilator (Iced)">Annihilator</button>
+</div>
 <label for="category">1. Choose a category</label>
 <select id="category"></select>
 <label for="drink">2. Choose your drink</label>
@@ -15,3 +23,4 @@
 <button class="clear-btn" id="clearBtn" type="button">Clear order</button>
 </div>
 </section>
+<div class="sticky-totals" id="stickyTotals" style="display:none" aria-live="polite"><span id="stickyTotalsText"></span><button type="button" id="stickyViewBtn">View order</button></div>

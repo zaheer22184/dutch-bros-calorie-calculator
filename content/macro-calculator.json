@@ -7,12 +7,12 @@
   "hasNav": true,
   "lastmod": "2026-12-25",
   "seo": {
-    "title": "Dutch Bros Macro Calculator (2026) \u2014 Protein, Carbs & Fat",
-    "description": "Dutch Bros macros by drink and size: protein, carbs and fat for the full menu, from the official October 2026 guide.",
-    "ogTitle": "Dutch Bros Macro Calculator (2026) \u2014 Protein, Carbs & Fat",
-    "ogDescription": "Dutch Bros macros by drink and size: protein, carbs and fat for the full menu, from the official October 2026 guide.",
-    "twitterTitle": "Dutch Bros Macro Calculator (2026) \u2014 Protein, Carbs & Fat",
-    "twitterDescription": "Dutch Bros macros by drink and size: protein, carbs and fat for the full menu, from the official October 2026 guide.",
+    "title": "Dutch Bros Macro Calculator (2026) \u2014 Up to 42g Protein",
+    "description": "Dutch Bros macros ranked: highest-protein drinks up to 42 g, lowest-carb orders, and Golden Eagle protein, carbs and fat by size.",
+    "ogTitle": "Dutch Bros Macro Calculator (2026) \u2014 Up to 42g Protein",
+    "ogDescription": "Dutch Bros macros ranked: highest-protein drinks up to 42 g, lowest-carb orders, and Golden Eagle protein, carbs and fat by size.",
+    "twitterTitle": "Dutch Bros Macro Calculator (2026) \u2014 Up to 42g Protein",
+    "twitterDescription": "Dutch Bros macros ranked: highest-protein drinks up to 42 g, lowest-carb orders, and Golden Eagle protein, carbs and fat by size.",
     "canonical": "https://dutchbroscaloriecalculators.com/macro-calculator/",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/macro-calculator/",
@@ -22,7 +22,7 @@
     "twitterCard": "summary_large_image",
     "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-macro-calculator.jpg"
   },
-  "intro": "Dutch Bros now publishes protein, carbs and fat for every drink \u2014 so the calculator on the <a href=\"/\">homepage</a> shows macros alongside calories, sugar and caffeine. This page ranks the menu by macros: the highest-protein drinks, the lowest-carb orders, and how the Dutch Faves actually break down.",
+  "intro": "Dutch Bros publishes protein, carbs and fat in its official nutrition guide \u2014 so the calculator on the <a href=\"/\">homepage</a> shows macros alongside calories, sugar and caffeine for its 305 menu entries. This page ranks the menu by macros: the highest-protein drinks, the lowest-carb orders, and how the Dutch Faves actually break down.",
   "disclaimer": "Figures are the standard builds as published in the Dutch Bros official nutrition guide (October 30, 2026). Toppings such as Soft Top and whipped cream are not included in the base recipe. When a number really matters, check the Dutch Bros app.",
   "groups": [
     {
@@ -118,7 +118,7 @@
       "h2": "Lowest-carb Dutch Bros drinks",
       "blocks": [
         {
-          "p": "Carbs track sugar almost exactly on this menu \u2014 so the lowest-carb orders are the same drinks as the lowest-calorie ones. Plain tea and black coffee are effectively carb-free:"
+          "p": "Carbs track sugar almost exactly on this menu \u2014 so the lowest-carb orders are the same drinks as the lowest-calorie ones. Plain tea and black coffee are effectively carb-free. The calorie side of the same list is ranked in the <a href=\"/low-calorie-drinks/\">lowest-calorie Dutch Bros drinks</a>:"
         },
         {
           "table": {
@@ -210,7 +210,7 @@
           "p": "Three things decide a drink\u2019s macros. The <strong>milk</strong> sets the protein and fat: breve (half-and-half) is the richest, whole milk sits in the middle, and almond or oat milk is the lightest. The <strong>syrup and sauce</strong> set the carbs and sugar \u2014 a large freeze can carry more than 150 g of carbs from syrup and ice cream base alone. And the <strong><a href=\"/protein-milk/\">Dutch Bros protein milk</a></strong> adds protein without adding much sugar: the medium iced Protein Latte carries 26 g of protein for 220 calories, against 13 g for a plain medium iced latte at 190 calories."
         },
         {
-          "p": "The calculator on the <a href=\"/\">homepage</a> now shows carbs and fat for every drink and size, and adds them into your order total \u2014 so you can build a whole order and see the macros before you drive to the window."
+          "p": "The calculator on the <a href=\"/\">homepage</a> now shows carbs and fat for all 305 menu entries by size, and adds them into your order total \u2014 so you can build a whole order and see the macros before you drive to the window."
         }
       ]
     },
@@ -221,7 +221,7 @@
       "h2": "Golden Eagle macros, by size",
       "blocks": [
         {
-          "p": "The Golden Eagle is the most-searched Dutch Fave, so here is its full macro split, iced, by size:"
+          "p": "The <a href=\"/golden-eagle-calories/\">Golden Eagle</a> is the most-searched Dutch Fave, so here is its full macro split, iced, by size:"
         },
         {
           "table": {
@@ -288,6 +288,10 @@
     {
       "q": "What are the macros in a Golden Eagle?",
       "a": "Iced, by size: small is 320 calories with 6 g of protein, 39 g of carbs and 15 g of fat; medium is 460 calories with 10 g of protein, 43 g of carbs and 27 g of fat; large is 540 calories with 12 g of protein, 46 g of carbs and 34 g of fat."
+    },
+    {
+      "q": "Does Dutch Bros publish carbs and fat?",
+      "a": "Yes \u2014 the official nutrition guide dated October 30, 2026 lists calories, fat, carbs, sugar, protein and caffeine for the menu entries it covers, and the calculator on this site shows them for all 305 entries."
     }
   ],
   "type": "guide",
@@ -317,7 +321,7 @@
     },
     {
       "q": "Does Dutch Bros publish carbs and fat?",
-      "a": "Yes \u2014 the official nutrition guide dated October 30, 2026 lists calories, fat, carbs, sugar, protein and caffeine for every drink, and the calculator on this site shows them all."
+      "a": "Yes \u2014 the official nutrition guide dated October 30, 2026 lists calories, fat, carbs, sugar, protein and caffeine for the menu entries it covers, and the calculator on this site shows them for all 305 entries."
     }
   ]
 }

@@ -73,10 +73,10 @@ function menuLiteral(menu) {
   return `{\n${cats.join(",\n")}\n}`;
 }
 
-/** FAQPage JSON-LD block, exactly as in the original pages. */
-function jsonLdBlock(faqSchema) {
-  if (!faqSchema || !faqSchema.length) return "";
-  const qs = faqSchema
+/** FAQPage JSON-LD block, generated from the visible FAQ so schema and page always match. */
+function jsonLdBlock(visibleFaq) {
+  if (!visibleFaq || !visibleFaq.length) return "";
+  const qs = visibleFaq
     .map(
       ({ q, a }) =>
         `{"@type":"Question","name":${JSON.stringify(q)},"acceptedAnswer":{"@type":"Answer","text":${JSON.stringify(a)}}}`
@@ -132,6 +132,14 @@ function groupHtml(g, page, calculatorCard) {
 /* Page rendering                                                      */
 /* ------------------------------------------------------------------ */
 
+/** Footer "Updated" label from the page's own lastmod (never a site-wide stale date). */
+function updatedLabel(page, site) {
+  if (!page.lastmod) return site.updated;
+  const months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const [y, m, d] = page.lastmod.split("-").map(Number);
+  return `${months[m - 1]} ${d}, ${y}`;
+}
+
 function renderPage(page, site, layout, cssByVariant, calculatorCard, calculatorJs) {
   const seo = page.seo;
   const og = [
@@ -170,8 +178,8 @@ function renderPage(page, site, layout, cssByVariant, calculatorCard, calculator
   const groups = groupParts.join("\n\n");
   const footer =
     page.footerStyle === "home"
-      ? `${site.siteName} &middot; Updated ${site.updated}`
-      : `<a href="/">${site.siteName}</a> &middot; Updated ${site.updated}`;
+      ? `${site.siteName} &middot; Updated ${updatedLabel(page, site)}`
+      : `<a href="/">${site.siteName}</a> &middot; Updated ${updatedLabel(page, site)}`;
   let script = "";
   if (page.type === "home") {
     const js = calculatorJs.replace("__MENU__", menuLiteral(page.menu));
@@ -186,7 +194,7 @@ function renderPage(page, site, layout, cssByVariant, calculatorCard, calculator
     "{{TWITTER_TAGS}}": twitter.join("\n"),
     "{{ADSENSE}}": adsense,
     "{{CSS}}": cssByVariant[page.css],
-    "{{JSON_LD}}": jsonLdBlock(page.faqSchema),
+    "{{JSON_LD}}": jsonLdBlock(page.faq || page.faqSchema),
     "{{BREADCRUMB_LD}}": breadcrumbLd(page, site),
     "{{BREADCRUMB}}": breadcrumb,
     "{{H1}}": page.h1,

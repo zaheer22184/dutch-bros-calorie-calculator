@@ -437,7 +437,7 @@
       ]
     },
     {
-      "callout": "<strong>Best ratio on the menu:</strong> twenty-six grams of protein for 220 calories and 15 g of sugar \u2014 the medium iced Protein Latte \u2014 is a genuinely strong ratio. Compare that with a large iced Latte at 16 g of protein for 230 calories: the protein latte costs about the same calories and delivers 10 g more protein."
+      "callout": "<strong>Best ratio on the menu:</strong> twenty-six grams of protein for 220 calories and 15 g of sugar \u2014 the medium iced Protein Latte \u2014 is a genuinely strong ratio. Compare that with a medium iced Latte at 13 g of protein for 190 calories: the protein latte costs 30 more calories and delivers double the protein."
     },
     {
       "h2": "Which protein latte should you order?",
@@ -449,7 +449,7 @@
           "p": "One allergen note worth knowing: most protein drinks list milk only \u2014 the exception is the Hopscotch Zero Sugar Added builds, which also list soy. If soy is an issue, check the guide\u2019s allergen column before ordering a protein build."
         },
         {
-          "p": "For protein, carbs and fat rankings across the whole menu, see the <a href=\"/macro-calculator/\">Dutch Bros macro calculator</a>. To compare these against any other drink, use the <a href=\"/\">Dutch Bros calorie calculator</a> \u2014 the protein lattes are listed under the Protein Coffee category with calories, sugar, caffeine and protein by size."
+          "p": "For highest-protein and lowest-carb rankings, see the <a href=\"/macro-calculator/\">Dutch Bros macro calculator</a>. To compare these against any other drink, use the <a href=\"/\">Dutch Bros calorie calculator</a> \u2014 the protein lattes are listed under the Protein Coffee category with calories, sugar, caffeine and protein by size. For caffeine across the menu, see <a href=\"/caffeine/\">Dutch Bros caffeine by drink and size</a>; for zero-sugar ordering beyond the protein builds, see the <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a>."
         }
       ]
     },
@@ -478,15 +478,19 @@
   "faqSchema": [
     {
       "q": "How much protein is in a Dutch Bros protein latte?",
-      "a": "The Protein Latte carries 16 g of protein at small iced, 26 g at medium and 32 g at large; hot builds run higher, up to 42 g at large. The Vanilla Zero Sugar Added Protein Latte carries 13 / 23 / 29 g iced by size."
+      "a": "The Protein Latte carries 16 g of protein at small iced, 26 g at medium and 32 g at large; hot builds run higher, up to 42 g at large. The Vanilla Zero Sugar Added Protein Latte carries 13 / 23 / 29 g iced by size, and the Hopscotch Protein Latte carries 13 / 23 / 29 g iced."
     },
     {
       "q": "Does Dutch Bros protein milk have sugar?",
-      "a": "The Vanilla Zero Sugar Added Protein Latte has 8 g of sugar at small iced, 14 g at medium and 17 g at large. The Hopscotch Protein Latte is sweeter at 37 / 43 / 46 g."
+      "a": "Yes. The plain Protein Latte has 9 / 15 / 19 g of sugar iced by size (15 / 21 / 25 g hot). The lowest-sugar protein builds are the Zero Sugar Added ones: the Vanilla Zero Sugar Added Protein Latte has 8 / 14 / 17 g iced by size, and the Hopscotch Zero Sugar Added Protein Latte has 7 / 13 / 16 g. Flavored regular builds run much higher \u2014 the Hopscotch Protein Latte is 37 / 43 / 46 g iced."
     },
     {
       "q": "Do Dutch Bros protein drinks contain soy?",
       "a": "Only the Hopscotch Zero Sugar Added protein builds list soy. The other protein drinks list milk only."
+    },
+    {
+      "q": "What is the highest-protein drink at Dutch Bros?",
+      "a": "The large hot Protein Latte at 42 g of protein \u2014 but the medium iced Protein Latte is the better ratio at 26 g for 220 calories and only 15 g of sugar."
     }
   ],
   "faqHeading": "Frequently asked questions",

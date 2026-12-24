@@ -9,7 +9,7 @@
       "q": "How many calories are in a medium Dutch Bros drink?"
     },
     {
-      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10.",
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10.",
       "q": "What is the lowest-calorie drink at Dutch Bros?"
     },
     {
@@ -24,16 +24,20 @@
   "faqHeading": "Frequently asked questions",
   "faqSchema": [
     {
-      "a": "It depends on the drink: a medium zero-sugar Rebel is 10 calories, a medium iced latte is 190, a medium Golden Eagle is 460 and a medium Golden Eagle Freeze is 700.",
+      "a": "It depends on the drink: a medium zero-sugar Rebel is 10 calories, a medium iced latte is 190, a medium Golden Eagle is 460 and a medium Golden Eagle Freeze is 700. Most medium lattes sit between 190 and 470 calories.",
       "q": "How many calories are in a medium Dutch Bros drink?"
     },
     {
-      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10.",
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10.",
       "q": "What is the lowest-calorie drink at Dutch Bros?"
     },
     {
       "a": "A large Sprinkle Cookie Shake at 1,050 calories, followed by the large Sprinkle Cookie Freeze at 1,040 and the large White Chocolate Shake at 1,010.",
       "q": "What is the highest-calorie drink at Dutch Bros?"
+    },
+    {
+      "a": "Yes, a lot. A Golden Eagle is 320 at small, 460 at medium and 540 at large \u2014 and hot and iced cups hold different volumes, so a large iced drink is 32 oz against a large hot drink's 20 oz.",
+      "q": "Do calories change with size at Dutch Bros?"
     }
   ],
   "footerStyle": "guide",
@@ -41,7 +45,7 @@
     {
       "blocks": [
         {
-          "p": "The whole Dutch Bros menu, every drink and every size, in one table. All figures are the standard builds as published in the Dutch Bros official nutrition guide (October 30, 2026) \u2014 the base recipe, before custom changes like a different milk or extra syrup."
+          "p": "All 305 menu entries \u2014 drinks, food and toppings \u2014 in one table, at their published sizes. All figures are the standard builds as published in the Dutch Bros official nutrition guide (October 30, 2026) \u2014 the base recipe, before custom changes like a different milk or extra syrup."
         },
         {
           "table": {
@@ -1886,7 +1890,7 @@
           }
         },
         {
-          "p": "For sugar, caffeine and protein on the same drinks, see the <a href=\"/nutrition/\">Dutch Bros nutrition facts</a> page \u2014 or build your order in the <a href=\"/\">Dutch Bros calorie calculator</a> and watch the totals update."
+          "p": "For category nutrition examples, see the <a href=\"/nutrition/\">Dutch Bros nutrition facts</a> page; for caffeine on the 288 drink entries, see <a href=\"/caffeine/\">Dutch Bros caffeine by drink and size</a> \u2014 or build your order in the <a href=\"/\">Dutch Bros calorie calculator</a> and watch the totals update."
         }
       ],
       "h2": "The full menu, by calories"
@@ -1945,7 +1949,7 @@
           }
         },
         {
-          "p": "The pattern is simple: anything built on black coffee, cold brew or a zero-sugar Rebel stays under 150 calories. The calories arrive with the milk, the syrup and the blended base \u2014 not with the espresso."
+          "p": "The pattern is simple: anything built on black coffee, cold brew or a zero-sugar Rebel stays under 150 calories. Every entry at 70 calories or less is ranked on the <a href=\"/low-calorie-drinks/\">lowest-calorie Dutch Bros drinks</a> page. The calories arrive with the milk, the syrup and the blended base \u2014 not with the espresso."
         }
       ],
       "h2": "Lowest-calorie drinks on the menu"
@@ -1999,7 +2003,7 @@
           }
         },
         {
-          "p": "The biggest numbers are all blended drinks and shakes \u2014 a large Sprinkle Cookie Shake at 1,050 calories is more than half a day\u2019s food in one cup. But a large hot breve can pass 700 calories too, so heat alone does not make a drink light."
+          "p": "The biggest numbers are all blended drinks and shakes \u2014 a large Sprinkle Cookie Shake at 1,050 calories is more than half a day\u2019s food in one cup. The seasonal drinks are broken out in the <a href=\"/holiday-menu-calories/\">Dutch Bros holiday menu calories</a> guide. But a large hot breve can pass 700 calories too, so heat alone does not make a drink light."
         }
       ],
       "h2": "Highest-calorie drinks on the menu"
@@ -2025,24 +2029,24 @@
     "alt": "Row of iced coffee drinks in tall glasses on a bright cafe counter",
     "src": "/dutch-bros-menu-calories.jpg"
   },
-  "intro": "The whole Dutch Bros menu, every drink and every size, in one table \u2014 from 5 calories to 1,050. All figures are the standard builds as published in the Dutch Bros official nutrition guide (October 30, 2026).",
-  "lastmod": "2026-12-05",
+  "intro": "All 305 Dutch Bros menu entries \u2014 drinks, food and toppings \u2014 in one table, from 0 calories to 1,050. Sizes are shown where the guide publishes them. All figures are the standard builds as published in the Dutch Bros official nutrition guide (October 30, 2026).",
+  "lastmod": "2026-12-25",
   "priority": 0.8,
   "seo": {
     "canonical": "https://dutchbroscaloriecalculators.com/menu-calories/",
-    "description": "Every Dutch Bros drink\u2019s calories by size, small to large \u2014 the full menu in one table, from 5 calories to 1,050.",
-    "ogDescription": "The full Dutch Bros menu in one table \u2014 every drink, every size, 5 to 970 calories.",
+    "description": "Calories for all 305 Dutch Bros menu entries in one table, from 0 to 1,050, at their published sizes. Plus the lowest and highest drinks.",
+    "ogDescription": "Calories for all 305 Dutch Bros menu entries in one table, from 0 to 1,050, at their published sizes. Plus the lowest and highest drinks.",
     "ogImage": "https://dutchbroscaloriecalculators.com/dutch-bros-menu-calories.jpg",
     "ogImageHeight": "800",
     "ogImageWidth": "1200",
-    "ogTitle": "Dutch Bros Menu Calories (2026)",
+    "ogTitle": "Dutch Bros Menu Calories (2026) \u2014 305 Entries by Size",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/menu-calories/",
-    "title": "Dutch Bros Menu Calories (2026) \u2014 Full Menu by Size",
+    "title": "Dutch Bros Menu Calories (2026) \u2014 305 Entries by Size",
     "twitterCard": "summary_large_image",
-    "twitterDescription": "The full Dutch Bros menu in one table \u2014 every drink, every size, 5 to 970 calories.",
+    "twitterDescription": "Calories for all 305 Dutch Bros menu entries in one table, from 0 to 1,050, at their published sizes. Plus the lowest and highest drinks.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-menu-calories.jpg",
-    "twitterTitle": "Dutch Bros Menu Calories (2026)"
+    "twitterTitle": "Dutch Bros Menu Calories (2026) \u2014 305 Entries by Size"
   },
   "slug": "menu-calories",
   "type": "guide",

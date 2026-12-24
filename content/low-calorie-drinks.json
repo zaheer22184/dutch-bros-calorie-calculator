@@ -2,23 +2,23 @@
   "slug": "low-calorie-drinks",
   "url": "/low-calorie-drinks/",
   "type": "guide",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-25",
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
-    "title": "Low Calorie Dutch Bros Drinks (2026): Lightest Orders",
-    "description": "Low calorie Dutch Bros drinks ranked by calories \u2014 plain tea is 0 calories, the lightest flavored drink 5. See the full list and how to order lighter.",
+    "title": "Low Calorie Dutch Bros Drinks (2026) \u2014 31 at 70 Cal or Less",
+    "description": "31 Dutch Bros drink entries at 70 calories or less, ranked by lightest size. Plain teas and Zero Sugar Strawberry Soda are 0; see how to order lighter.",
     "canonical": "https://dutchbroscaloriecalculators.com/low-calorie-drinks/",
-    "ogTitle": "Low Calorie Dutch Bros Drinks (2026)",
-    "ogDescription": "The lightest Dutch Bros order is 5 calories. See the full low-calorie list and how to order any drink lighter.",
+    "ogTitle": "Low Calorie Dutch Bros Drinks (2026) \u2014 31 at 70 Cal or Less",
+    "ogDescription": "All 31 Dutch Bros drink entries whose lightest size is 70 calories or less \u2014 plus how to order any drink lighter.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/low-calorie-drinks/",
     "ogImage": "https://dutchbroscaloriecalculators.com/low-calorie-dutch-bros-drinks.jpg",
     "ogImageWidth": "1200",
     "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
-    "twitterTitle": "Low Calorie Dutch Bros Drinks (2026)",
-    "twitterDescription": "The lightest Dutch Bros order is 5 calories. See the full low-calorie list and how to order any drink lighter.",
+    "twitterTitle": "Low Calorie Dutch Bros Drinks (2026) \u2014 31 at 70 Cal or Less",
+    "twitterDescription": "All 31 Dutch Bros drink entries whose lightest size is 70 calories or less \u2014 plus how to order any drink lighter.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/low-calorie-dutch-bros-drinks.jpg"
   },
   "image": {
@@ -27,20 +27,20 @@
   },
   "h1": "Low Calorie Dutch Bros Drinks",
   "breadcrumb": "Low Calorie Drinks",
-  "intro": "The menu has more room here than its reputation suggests. A plain tea is 0 calories, and the lightest flavored order is 5 \u2014 here is the full low-calorie list, ranked.",
+  "intro": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. Here are all 31 drink entries whose lightest published size is 70 calories or less, ranked.",
   "hasNav": true,
   "groups": [
     {
       "h2": "Lowest-calorie Dutch Bros drinks, ranked",
       "blocks": [
         {
-          "p": "These are genuinely light orders rather than the least-bad options on a heavy board. Every figure is the drink's standard build as Dutch Bros publishes it."
+          "p": "This table is complete for its threshold: every drink entry in the calculator whose lightest published size is 70 calories or less. Food and toppings are excluded, and some drinks stay at the same calories in a larger size. Every figure is the standard build as Dutch Bros publishes it."
         },
         {
           "table": {
             "headers": [
               "Drink",
-              "Size",
+              "Lightest size",
               "Calories",
               "Sugar",
               "Caffeine"
@@ -48,17 +48,73 @@
             "rows": [
               [
                 "Ceylon Tea",
-                "Hot",
+                "Small",
                 "0",
                 "0 g",
                 "0 mg"
               ],
               [
-                "Green Tea",
-                "Hot",
+                "Cinnamon Spice Tea",
+                "Small",
                 "0",
                 "0 g",
-                "40 / 40 / 80 mg"
+                "50 mg"
+              ],
+              [
+                "Earl Grey Tea",
+                "Small",
+                "0",
+                "0 g",
+                "50 mg"
+              ],
+              [
+                "Green Tea",
+                "Small",
+                "0",
+                "0 g",
+                "40 mg"
+              ],
+              [
+                "Paris Black Tea",
+                "Small",
+                "0",
+                "0 g",
+                "50 mg"
+              ],
+              [
+                "Zero Sugar Strawberry Black Tea (Hot)",
+                "Small",
+                "0",
+                "0 g",
+                "50 mg"
+              ],
+              [
+                "Zero Sugar Strawberry Black Tea (Iced)",
+                "Small",
+                "0",
+                "0 g",
+                "30 mg"
+              ],
+              [
+                "Zero Sugar Strawberry Green Tea (Hot)",
+                "Small",
+                "0",
+                "0 g",
+                "40 mg"
+              ],
+              [
+                "Zero Sugar Strawberry Green Tea (Iced)",
+                "Small",
+                "0",
+                "0 g",
+                "25 mg"
+              ],
+              [
+                "Zero Sugar Strawberry Soda",
+                "Small",
+                "0",
+                "0 g",
+                "0 mg"
               ],
               [
                 "Zero Sugar Double Rainbro Rebel (Blended)",
@@ -68,18 +124,67 @@
                 "55 mg"
               ],
               [
-                "Americano",
-                "Small / Medium",
+                "Zero Sugar Peach Vanilla Rebel (Blended)",
+                "Small",
+                "5",
+                "0 g",
+                "55 mg"
+              ],
+              [
+                "Zero Sugar Strawberry Rebel (Blended)",
+                "Small",
+                "5",
+                "0 g",
+                "57 mg"
+              ],
+              [
+                "Zero Sugar Tigers Blood Rebel (Blended)",
+                "Small",
+                "5",
+                "0 g",
+                "55 mg"
+              ],
+              [
+                "Americano (Hot)",
+                "Small",
                 "10",
                 "0 g",
                 "96 mg"
               ],
               [
-                "Zero Sugar Double Rainbro Rebel (Blended)",
-                "Medium / Large",
+                "Americano (Iced)",
+                "Small",
                 "10",
                 "0 g",
-                "85 / 115 mg"
+                "96 mg"
+              ],
+              [
+                "Cold Brew",
+                "Small",
+                "10",
+                "0 g",
+                "151 mg"
+              ],
+              [
+                "Myst w/ Sugar Free Peach",
+                "Small",
+                "10",
+                "2 g",
+                "45 mg"
+              ],
+              [
+                "Myst w/ Sugar Free Raspberry",
+                "Small",
+                "10",
+                "2 g",
+                "45 mg"
+              ],
+              [
+                "Myst w/ Sugar Free Rose City",
+                "Small",
+                "10",
+                "2 g",
+                "45 mg"
               ],
               [
                 "Myst w/ Sugar Free Strawberry Vanilla",
@@ -89,6 +194,41 @@
                 "45 mg"
               ],
               [
+                "Plain Myst",
+                "Small",
+                "10",
+                "2 g",
+                "45 mg"
+              ],
+              [
+                "Zero Sugar Double Rainbro Rebel (Iced)",
+                "Small",
+                "10",
+                "0 g",
+                "80 mg"
+              ],
+              [
+                "Zero Sugar Peach Vanilla Rebel (Iced)",
+                "Small",
+                "10",
+                "0 g",
+                "80 mg"
+              ],
+              [
+                "Zero Sugar Strawberry Rebel (Iced)",
+                "Small",
+                "10",
+                "0 g",
+                "80 mg"
+              ],
+              [
+                "Zero Sugar Tigers Blood Rebel (Iced)",
+                "Small",
+                "10",
+                "0 g",
+                "80 mg"
+              ],
+              [
                 "Nitro Cold Brew",
                 "Medium",
                 "20",
@@ -96,17 +236,38 @@
                 "295 mg"
               ],
               [
-                "Americano",
-                "Large",
-                "20",
+                "Zero Sugar Pink Flamingo Rebel (Iced)",
+                "Small",
+                "35",
                 "0 g",
-                "192 mg"
+                "75 mg"
+              ],
+              [
+                "Zero Sugar Pink Flamingo Rebel (Blended)",
+                "Small",
+                "60",
+                "0 g",
+                "55 mg"
+              ],
+              [
+                "911 Zero Sugar Added (Iced)",
+                "Small",
+                "70",
+                "2 g",
+                "289 mg"
+              ],
+              [
+                "Sweet Tea",
+                "Small",
+                "70",
+                "17 g",
+                "35 mg"
               ]
             ]
           }
         },
         {
-          "p": "Two things stand out. A zero-sugar Rebel delivers 55 to 115 mg of caffeine for five to ten calories, which competes directly with black coffee on the numbers while tasting nothing like it. And the gap between a plain iced latte and a Dutch Fave is almost entirely syrup and cream: 120 calories against 280, for the same shot of espresso underneath."
+          "p": "Two things stand out. A blended zero-sugar Rebel delivers 55 to 115 mg of caffeine for five to ten calories, which competes directly with black coffee on the numbers while tasting nothing like it. And the gap between a plain iced latte and a Dutch Fave is almost entirely syrup and cream: 120 calories against 280, for the same shot of espresso underneath. For caffeine across the menu, see <a href=\"/caffeine/\">Dutch Bros caffeine by drink and size</a>."
         }
       ]
     },
@@ -114,7 +275,7 @@
       "h2": "Low calorie Dutch Bros coffee",
       "blocks": [
         {
-          "p": "If you want coffee specifically, the lightest orders are a plain tea (0 calories) and the Americano (10 calories, small or medium), then Nitro Cold Brew (20 calories, 295 mg caffeine \u2014 the most caffeine for the fewest calories on the whole menu). A small iced latte at 120 calories is the lightest milky coffee; it is the same espresso as the Dutch Faves, without the syrup and cream that push a small Caramelizer to 280 calories."
+          "p": "If you want coffee specifically, the lightest orders are the Americano and Cold Brew (10 calories, small), then Nitro Cold Brew (20 calories, 295 mg caffeine \u2014 the most caffeine for the fewest calories on the whole menu). A small iced latte at 120 calories is the lightest milky coffee; it is the same espresso as the Dutch Faves, without the syrup and cream that push a small Caramelizer to 280 calories."
         },
         {
           "p": "Hot coffee drinkers should watch the cup: a hot drink tops out at 20 oz for a large, while a large iced drink is 32 oz \u2014 60% more liquid behind the same word. That is why a large iced drink almost always outranks its hot version on calories."
@@ -125,7 +286,7 @@
       "h2": "How to order a lighter Dutch Bros drink",
       "blocks": [
         {
-          "p": "<strong>Sugar-free syrup, please.</strong> Every flavored syrup has a sugar-free version at no extra cost \u2014 the biggest single cut available. <strong>Swap the milk:</strong> almond milk is the lightest option; switching a breve drink to almond milk is usually the largest calorie cut on any espresso order. <strong>Half sweet</strong> roughly halves the syrup. <strong>Skip the Soft Top</strong> \u2014 two scoops add 100 calories. And <strong>order a small instead of a medium</strong>: that alone saves 120 calories on a Caramelizer and 200 on a Freeze."
+          "p": "<strong>Sugar-free syrup, please.</strong> Dutch Bros lists <a href=\"/sugar-free-flavors/\">12 sugar free flavors</a> that swap at no extra cost \u2014 where your flavor is on that list, it is the biggest single cut available. Blue raspberry, blackberry, passion fruit and lime have no sugar-free version. <strong>Swap the milk:</strong> almond milk is the lightest option; switching a breve drink to almond milk is usually the largest calorie cut on any espresso order. <strong>Half sweet</strong> roughly halves the syrup. <strong>Skip the <a href=\"/soft-top-calories/\">Soft Top</a></strong> \u2014 two scoops add 100 calories. And <strong>order a small instead of a medium</strong>: that alone saves 120 calories on a Caramelizer and 200 on a Freeze."
         },
         {
           "p": "One trap: sugar-free does not mean low-calorie. A sugar-free breve with Soft Top still carries the fat from half-and-half. If calories are the goal, change the milk. If sugar is the goal, change the syrup. If both matter, change both and skip the topping. See the full <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> for the details."
@@ -142,7 +303,7 @@
   "faq": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10."
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10."
     },
     {
       "q": "What is the lowest-calorie Dutch Bros coffee?",
@@ -160,15 +321,19 @@
   "faqSchema": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10 calories."
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10."
     },
     {
       "q": "What is the lowest-calorie Dutch Bros coffee?",
-      "a": "The Americano at 10 calories (small or medium), followed by a small iced latte at 120 calories. Nitro cold brew is 20 calories with 295 mg of caffeine."
+      "a": "The Americano at 10 calories (small or medium), then Nitro Cold Brew at 20 calories with 295 mg of caffeine. A small iced latte is the lightest milky coffee at 120 calories."
     },
     {
       "q": "Which drink gives the most caffeine for the fewest calories?",
-      "a": "Nitro cold brew, at 295 mg of caffeine for 20 calories with no sugar."
+      "a": "Nitro cold brew, at 295 mg for 20 calories with no sugar. Nothing else on the menu comes close on that ratio."
+    },
+    {
+      "q": "What can I order at Dutch Bros on keto?",
+      "a": "An Americano, nitro or black cold brew, a zero-sugar Rebel, or a breve latte built with sugar-free syrup. Skip lemonades, sodas, shakes, smoothies and Freezes."
     }
   ],
   "faqHeading": "Frequently asked questions",

@@ -2,23 +2,23 @@
   "slug": "soft-top-calories",
   "url": "/soft-top-calories/",
   "type": "guide",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-25",
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
-    "title": "Dutch Bros Soft Top Calories (2026) \u2014 What It Adds",
+    "title": "Dutch Bros Soft Top Calories (2026) \u2014 100 Cal per 2 Scoops",
     "description": "Dutch Bros Soft Top calories: two scoops add 100 calories, 8 g of fat and 5 g of sugar. Here is what it is and how it changes your drink.",
     "canonical": "https://dutchbroscaloriecalculators.com/soft-top-calories/",
-    "ogTitle": "Dutch Bros Soft Top Calories (2026)",
-    "ogDescription": "Dutch Bros does not publish a Soft Top calorie figure. Here is what Soft Top is, what it adds, and how to order without it.",
+    "ogTitle": "Dutch Bros Soft Top Calories (2026) \u2014 100 Cal per 2 Scoops",
+    "ogDescription": "Two scoops of Dutch Bros Soft Top add 100 calories, 8 g of fat and 5 g of sugar. Here is what it adds and how to order without it.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/soft-top-calories/",
     "ogImage": "https://dutchbroscaloriecalculators.com/dutch-bros-soft-top.jpg",
     "ogImageWidth": "1200",
     "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
-    "twitterTitle": "Dutch Bros Soft Top Calories (2026)",
-    "twitterDescription": "Dutch Bros does not publish a Soft Top calorie figure. Here is what Soft Top is, what it adds, and how to order without it.",
+    "twitterTitle": "Dutch Bros Soft Top Calories (2026) \u2014 100 Cal per 2 Scoops",
+    "twitterDescription": "Two scoops of Dutch Bros Soft Top add 100 calories, 8 g of fat and 5 g of sugar. Here is what it adds and how to order without it.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-soft-top.jpg"
   },
   "image": {
@@ -104,7 +104,7 @@
           }
         },
         {
-          "p": "Every one of those figures is the drink <em>before</em> Soft Top. Add the topping and the real total is 100 calories higher per two scoops. A drizzle adds 20 calories. Whipped cream has no published figure \u2014 it is the one topping the guide does not list."
+          "p": "Every one of those figures is the drink <em>before</em> Soft Top. Add the topping and the real total is 100 calories higher per two scoops. A drizzle adds 20 calories. Whipped cream has no published figure \u2014 it is the one topping the guide does not list. Base-drink calories for all 305 menu entries are in the <a href=\"/menu-calories/\">Dutch Bros menu calories table</a>."
         }
       ]
     },
@@ -112,7 +112,7 @@
       "h2": "How to order without Soft Top",
       "blocks": [
         {
-          "p": "Say <strong>\"no Soft Top, no drizzle\"</strong> at the window. It is free, it changes nothing about the flavor underneath, and it saves 100 calories per drink. If you still want the creamy top but lighter overall, pair the skip with the two changes that matter most: <strong>sugar-free syrup</strong> (every flavored syrup has a sugar-free version at no extra cost) and <strong>almond milk</strong> instead of breve. See the full <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> and the <a href=\"/low-calorie-drinks/\">lowest-calorie Dutch Bros drinks</a> for the lightest orders on the board."
+          "p": "Say <strong>\"no Soft Top, no drizzle\"</strong> at the window. It is free, it changes nothing about the flavor underneath, and it saves 100 calories per drink. If you still want the creamy top but lighter overall, pair the skip with the two changes that matter most: <strong>sugar-free syrup</strong> (12 published flavors swap free; a few flavors have no sugar-free version) and <strong>almond milk</strong> instead of breve. See the full <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> and the <a href=\"/low-calorie-drinks/\">lowest-calorie Dutch Bros drinks</a> for the lightest orders on the board."
         }
       ]
     },
@@ -141,11 +141,19 @@
   "faqSchema": [
     {
       "q": "How many calories are in Dutch Bros Soft Top?",
-      "a": "Two scoops of Soft Top carry 100 calories, 8 g of fat, 6 g of carbs, 5 g of sugar and 1 g of protein, from the official guide. Toppings sit outside the base recipe, so the calories on the menu do not include it \u2014 add 100 to the base drink."
+      "a": "Two scoops of Soft Top carry 100 calories, 8 g of fat, 6 g of carbs, 5 g of sugar and 1 g of protein, from the official guide. Toppings sit outside the base recipe, so the menu calories do not include it \u2014 add 100 to the base drink."
+    },
+    {
+      "q": "Does Soft Top have sugar?",
+      "a": "Yes \u2014 5 g of sugar per two scoops, from the official guide."
     },
     {
       "q": "How do I order a Dutch Bros drink without Soft Top?",
       "a": "Say \"no Soft Top, no drizzle\" at the window. Toppings sit outside the base recipe, so skipping two scoops of Soft Top saves 100 calories."
+    },
+    {
+      "q": "Is a sugar-free drink with Soft Top still low calorie?",
+      "a": "Not necessarily. A sugar-free breve with Soft Top still carries the fat from the half-and-half and the cream on top \u2014 you removed the sugar and kept most of the calories. If calories are the goal, change the milk too and skip the topping."
     }
   ],
   "faqHeading": "Frequently asked questions",

@@ -2,23 +2,23 @@
   "slug": "nutrition",
   "url": "/nutrition/",
   "type": "guide",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-25",
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
-    "title": "Dutch Bros Nutrition Facts (2026) \u2014 Calories &amp; Protein",
-    "description": "Dutch Bros nutrition facts by drink category: calories, sugar, caffeine and protein for every drink, from official listings. Plus milk swaps and keto ordering.",
+    "title": "Dutch Bros Nutrition Facts (2026) \u2014 23 Drinks by Category",
+    "description": "Dutch Bros nutrition facts for 23 representative drinks by category, with caffeine ranges, sugar, milk swaps and keto ordering. Full table linked inside.",
     "canonical": "https://dutchbroscaloriecalculators.com/nutrition/",
-    "ogTitle": "Dutch Bros Nutrition Facts (2026)",
-    "ogDescription": "Calories, sugar, caffeine and protein for every Dutch Bros drink category, from official listings.",
+    "ogTitle": "Dutch Bros Nutrition Facts (2026) \u2014 23 Drinks by Category",
+    "ogDescription": "23 representative Dutch Bros drinks by category \u2014 calories, sugar, caffeine and protein, plus milk swaps.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/nutrition/",
     "ogImage": "https://dutchbroscaloriecalculators.com/dutch-bros-nutrition.jpg",
     "ogImageWidth": "1200",
     "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
-    "twitterTitle": "Dutch Bros Nutrition Facts (2026)",
-    "twitterDescription": "Calories, sugar, caffeine and protein for every Dutch Bros drink category, from official listings.",
+    "twitterTitle": "Dutch Bros Nutrition Facts (2026) \u2014 23 Drinks by Category",
+    "twitterDescription": "23 representative Dutch Bros drinks by category \u2014 calories, sugar, caffeine and protein, plus milk swaps.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-nutrition.jpg"
   },
   "image": {
@@ -27,7 +27,7 @@
   },
   "h1": "Dutch Bros Nutrition Facts",
   "breadcrumb": "Nutrition Facts",
-  "intro": "Calories, sugar, caffeine and protein for every Dutch Bros drink category \u2014 read from the official listings, with hot and cold cup sizes kept separate.",
+  "intro": "Calories, sugar, caffeine and protein for 23 representative Dutch Bros drinks, grouped by category \u2014 read from the official listings, with hot and cold cup sizes kept separate. This is a category guide, not the full menu; all 305 menu entries are in the <a href=\"/menu-calories/\">Dutch Bros menu calories table</a>.",
   "hasNav": true,
   "groups": [
     {
@@ -48,7 +48,7 @@
       "h2": "Dutch Bros nutrition by drink category",
       "blocks": [
         {
-          "p": "All values are the base build, small / medium / large. Use the <a href=\"/\">Dutch Bros calorie calculator</a> to check any single drink and size instantly."
+          "p": "All values are the base build, small / medium / large. The tables below are representative examples from each category, not every drink. Use the <a href=\"/\">Dutch Bros calorie calculator</a> to check any single drink and size instantly."
         }
       ]
     },
@@ -357,7 +357,7 @@
           }
         },
         {
-          "p": "The energy drinks are not the strongest thing on the menu \u2014 a large Cold Brew carries 301 mg against a large Rebel at 151 mg. The strongest drink overall is a large 911 Freeze at 440 mg, and it arrives with 124 g of sugar attached."
+          "p": "The energy drinks are not the strongest thing on the menu \u2014 a large Cold Brew carries 301 mg against a large Rebel at 151 mg. The strongest drink overall is a large 911 Freeze at 440 mg, and it arrives with 124 g of sugar attached. The full table is on the <a href=\"/caffeine/\">Dutch Bros caffeine by drink and size</a> page."
         }
       ]
     },
@@ -365,7 +365,7 @@
       "h2": "Sugar in Dutch Bros drinks",
       "blocks": [
         {
-          "p": "Sugar is the number that surprises people most, because flavor at Dutch Bros is delivered through syrup, and syrup is sugar. Dietary guidance suggests keeping added sugar under about 50 g a day on a 2,000-calorie diet. Measured against that, a large Sprinkle Cookie Shake is more than three and a half days\u2019 worth in one cup (185 g), and a large Chocolate Shake is more than three. The <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> exists precisely for the days you would rather not \u2014 every flavored syrup has a sugar-free version at no extra cost."
+          "p": "Sugar is the number that surprises people most, because flavor at Dutch Bros is delivered through syrup, and syrup is sugar. Dietary guidance suggests keeping added sugar under about 50 g a day on a 2,000-calorie diet. Measured against that, a large Sprinkle Cookie Shake is more than three and a half days\u2019 worth in one cup (185 g), and a large Chocolate Shake is more than three. The <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> exists precisely for the days you would rather not \u2014 12 published flavors swap free, though blue raspberry, blackberry, passion fruit and lime have no sugar-free version \u2014 see the <a href=\"/sugar-free-flavors/\">12 Dutch Bros sugar free flavors</a>."
         }
       ]
     },
@@ -426,7 +426,7 @@
   "faq": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10."
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10."
     },
     {
       "q": "Which Dutch Bros drink has the most sugar?",
@@ -448,11 +448,11 @@
   "faqSchema": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10 calories."
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10."
     },
     {
       "q": "Which Dutch Bros drink has the most sugar?",
-      "a": "A large Sprinkle Cookie Shake at 185 g of sugar, followed by a large Birthday Cake Shake and a large White Chocolate Shake at 174 g each."
+      "a": "A large Sprinkle Cookie Shake at 185 g. A large Birthday Cake Shake and a large White Chocolate Shake follow at 174 g each."
     },
     {
       "q": "What can I order at Dutch Bros on keto?",
@@ -461,6 +461,10 @@
     {
       "q": "Does Dutch Bros have oat milk and almond milk?",
       "a": "Yes, plus coconut milk. Almond is the lightest of the three, while oat sits near 2% milk on calories with a few more carbs."
+    },
+    {
+      "q": "Is chai at Dutch Bros high in caffeine?",
+      "a": "No. Chai is low in caffeine \u2014 15 to 45 mg depending on size and flavor. A plain iced chai is 20 mg at small, 25 at medium and 35 at large, and a hot chai runs 25 to 45 mg."
     }
   ],
   "faqHeading": "Frequently asked questions",

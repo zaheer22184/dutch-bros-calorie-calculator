@@ -2,15 +2,15 @@
   "slug": "home",
   "url": "/",
   "type": "home",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-25",
   "changefreq": "monthly",
   "priority": 1.0,
   "seo": {
     "title": "Dutch Bros Calorie Calculator (2026) \u2014 Calories &amp; Macros",
-    "description": "Dutch Bros calorie calculator: calories, sugar, caffeine, protein, carbs and fat for every drink and size \u2014 from the official October 2026 guide.",
+    "description": "Dutch Bros calorie calculator: calories, sugar, caffeine, protein, carbs and fat for 305 menu entries by size \u2014 from the official October 2026 guide.",
     "canonical": "https://dutchbroscaloriecalculators.com/",
     "ogTitle": "Dutch Bros Calorie Calculator (2026)",
-    "ogDescription": "Calories, sugar, caffeine, protein, carbs and fat for every Dutch Bros drink, by size.",
+    "ogDescription": "Calories, sugar, caffeine, protein, carbs and fat for 305 Dutch Bros menu entries, by size.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/",
     "ogImage": "https://dutchbroscaloriecalculators.com/hero-dutch-bros-iced-coffee.jpg",
@@ -18,7 +18,7 @@
     "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
     "twitterTitle": "Dutch Bros Calorie Calculator (2026)",
-    "twitterDescription": "Calories, sugar, caffeine, protein, carbs and fat for every Dutch Bros drink, by size.",
+    "twitterDescription": "Calories, sugar, caffeine, protein, carbs and fat for 305 Dutch Bros menu entries, by size.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/hero-dutch-bros-iced-coffee.jpg"
   },
   "image": {
@@ -183,7 +183,7 @@
       "h2": "How to order a lighter Dutch Bros drink",
       "blocks": [
         {
-          "p": "<strong>Sugar-free syrup, please.</strong> Every flavored syrup has a sugar-free version at no extra cost \u2014 the biggest single cut available. <strong>Swap the milk:</strong> almond milk is the lightest option; switching a breve drink to almond milk is usually the largest calorie cut on any espresso order. <strong>Half sweet</strong> roughly halves the syrup. <strong>Skip the Soft Top</strong> \u2014 two scoops add 100 calories the base recipe never counted. And <strong>order a small instead of a medium</strong>: that alone saves 120 calories on a Caramelizer and 200 on a Freeze."
+          "p": "<strong>Sugar-free syrup, please.</strong> Dutch Bros lists 12 sugar-free flavors (11 year-round, plus peppermint in season), and swapping to one costs nothing \u2014 where your flavor is on that list, it is the biggest single cut available. <strong>Swap the milk:</strong> almond milk is the lightest option; switching a breve drink to almond milk is usually the largest calorie cut on any espresso order. <strong>Half sweet</strong> roughly halves the syrup. <strong>Skip the Soft Top</strong> \u2014 two scoops add 100 calories the base recipe never counted. And <strong>order a small instead of a medium</strong>: that alone saves 120 calories on a Caramelizer and 200 on a Freeze."
         },
         {
           "p": "One trap: sugar-free does not mean low-calorie. A sugar-free breve with Soft Top still carries the fat from half-and-half. If calories are the goal, change the milk. If sugar is the goal, change the syrup. If both matter, change both and skip the topping."
@@ -197,7 +197,7 @@
           "p": "More from the same verified numbers \u2014 every figure from the Dutch Bros official nutrition guide (October 30, 2026):"
         },
         {
-          "p": "<strong><a href=\"/sugar-free/\">Dutch Bros sugar free menu</a></strong> \u2014 every flavored syrup has a sugar-free version, free. <strong><a href=\"/sugar-free-flavors/\">Dutch Bros sugar free flavors</a></strong> \u2014 the official 12 flavors, and which drink uses each one. <strong><a href=\"/low-calorie-drinks/\">Low calorie Dutch Bros drinks</a></strong> \u2014 the lightest order is a plain tea at 0 calories. <strong><a href=\"/golden-eagle-calories/\">Golden Eagle calories</a></strong> \u2014 320 / 460 / 540 by size, plus the Freeze and Chai Breve. <strong><a href=\"/nutrition/\">Dutch Bros nutrition facts</a></strong> \u2014 the full menu by category, with caffeine ranges and milk swaps. <strong><a href=\"/soft-top-calories/\">Soft Top calories</a></strong> \u2014 two scoops add 100 calories. <strong><a href=\"/protein-milk/\">Dutch Bros protein milk</a></strong> \u2014 protein lattes with up to 42 g of protein. <strong><a href=\"/caffeine/\">Dutch Bros caffeine</a></strong> \u2014 every drink\u2019s caffeine by size, 0 to 440 mg. <strong><a href=\"/menu-calories/\">Dutch Bros menu calories</a></strong> \u2014 the whole menu in one table, 5 to 1,050 calories. <strong><a href=\"/holiday-menu-calories/\">Dutch Bros holiday menu calories</a></strong> \u2014 all 23 seasonal drinks by size, 130 to 1,050 calories. <strong><a href=\"/macro-calculator/\">Dutch Bros macro calculator</a></strong> \u2014 protein, carbs and fat for every drink."
+          "p": "<strong><a href=\"/sugar-free/\">Dutch Bros sugar free menu</a></strong> \u2014 12 published flavors swap free; a few flavors have no sugar-free version. <strong><a href=\"/sugar-free-flavors/\">Dutch Bros sugar free flavors</a></strong> \u2014 the official 12 flavors, and which drink uses each one. <strong><a href=\"/low-calorie-drinks/\">Low calorie Dutch Bros drinks</a></strong> \u2014 the lightest order is a plain tea at 0 calories. <strong><a href=\"/golden-eagle-calories/\">Golden Eagle calories</a></strong> \u2014 320 / 460 / 540 by size, plus the Freeze and Chai Breve. <strong><a href=\"/nutrition/\">Dutch Bros nutrition facts</a></strong> \u2014 23 representative drinks by category, with caffeine ranges and milk swaps. <strong><a href=\"/soft-top-calories/\">Soft Top calories</a></strong> \u2014 two scoops add 100 calories. <strong><a href=\"/protein-milk/\">Dutch Bros protein milk</a></strong> \u2014 protein lattes with up to 42 g of protein. <strong><a href=\"/caffeine/\">Dutch Bros caffeine</a></strong> \u2014 288 drink entries by size, 0 to 440 mg. <strong><a href=\"/menu-calories/\">Dutch Bros menu calories</a></strong> \u2014 305 menu entries in one table, 0 to 1,050 calories. <strong><a href=\"/holiday-menu-calories/\">Dutch Bros holiday menu calories</a></strong> \u2014 all 23 seasonal drinks by size, 130 to 1,050 calories. <strong><a href=\"/macro-calculator/\">Dutch Bros macro calculator</a></strong> \u2014 protein, carbs and fat for every drink."
         }
       ]
     },
@@ -208,7 +208,7 @@
   "faq": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "Plain tea is 0 calories \u2014 a hot green tea or Ceylon tea carries nothing at all. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10."
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10."
     },
     {
       "q": "Which drink gives the most caffeine for the fewest calories?",
@@ -220,7 +220,7 @@
     },
     {
       "q": "Does Dutch Bros charge extra for sugar-free syrup?",
-      "a": "No. Every flavored syrup has a sugar-free version at no additional cost, which makes it the cheapest change you can make to any drink."
+      "a": "No. Dutch Bros lists 12 sugar-free flavors \u2014 11 year-round, plus peppermint in season \u2014 and swapping to one costs nothing. A few flavors, including blue raspberry, blackberry, passion fruit and lime, have no sugar-free version."
     },
     {
       "q": "Is Dutch Bros tea a low-calorie option?",
@@ -250,27 +250,43 @@
   "faqSchema": [
     {
       "q": "What is the lowest-calorie drink at Dutch Bros?",
-      "a": "Plain tea is 0 calories. The lowest-calorie flavored drink is a small blended Zero Sugar Double Rainbro Rebel at 5 calories, with the Americano just behind at 10 calories."
+      "a": "Plain teas, zero-sugar strawberry teas and Zero Sugar Strawberry Soda are 0 calories. The lightest Rebel is a small blended Zero Sugar Double Rainbro at 5 calories; an Americano is 10."
     },
     {
       "q": "Which drink gives the most caffeine for the fewest calories?",
-      "a": "Nitro cold brew, at 295 mg of caffeine for 20 calories with no sugar."
+      "a": "Nitro cold brew, at 295 mg for 20 calories with no sugar. Nothing else on the menu comes close on that ratio."
     },
     {
       "q": "How many calories are in a medium Rebel?",
-      "a": "It depends on the build. A medium Shark Attack Rebel is 320 calories with 77 g of sugar, while a medium zero-sugar Rebel is 10 calories with no sugar."
+      "a": "It depends entirely on the build. A medium Shark Attack is 320 calories with 77 g of sugar, while a medium zero-sugar Rebel is 10 calories with none."
     },
     {
       "q": "Does Dutch Bros charge extra for sugar-free syrup?",
-      "a": "No. Every flavored syrup has a sugar-free version at no additional cost."
+      "a": "No. Dutch Bros lists 12 sugar-free flavors \u2014 11 year-round, plus peppermint in season \u2014 and swapping to one costs nothing. A few flavors, including blue raspberry, blackberry, passion fruit and lime, have no sugar-free version."
+    },
+    {
+      "q": "Is Dutch Bros tea a low-calorie option?",
+      "a": "Plain green tea is 0 calories \u2014 the guide lists it unsweetened. The flavored teas, like Double Rainbro Green Tea, are sweetened and carry sugar, so check the build before assuming a tea is light."
     },
     {
       "q": "Which Dutch Bros drink has the most sugar?",
-      "a": "A large Sprinkle Cookie Shake at 185 g of sugar, followed by a large Birthday Cake Shake and a large White Chocolate Shake at 174 g each."
+      "a": "A large Sprinkle Cookie Shake at 185 g. A large Birthday Cake Shake and a large White Chocolate Shake follow at 174 g each."
     },
     {
       "q": "What can I order at Dutch Bros on keto?",
       "a": "An Americano, nitro or black cold brew, a zero-sugar Rebel, or a breve latte built with sugar-free syrup. Skip lemonades, sodas, shakes, smoothies and Freezes."
+    },
+    {
+      "q": "Does Dutch Bros have oat milk and almond milk?",
+      "a": "Yes, plus coconut milk. Almond is the lightest of the three, while oat sits near 2% milk on calories with a few more carbs."
+    },
+    {
+      "q": "Is chai at Dutch Bros high in caffeine?",
+      "a": "No. Chai is low in caffeine \u2014 15 to 45 mg depending on size and flavor. A plain iced chai is 20 mg at small, 25 at medium and 35 at large, and a hot chai runs 25 to 45 mg."
+    },
+    {
+      "q": "Why do the calories in the app differ from what I read online?",
+      "a": "Usually because the online figure describes a different build, a different cup line, or an older menu. Hot and cold cups hold different volumes, which alone accounts for many of the discrepancies."
     }
   ],
   "faqHeading": "Frequently asked questions",

@@ -34,6 +34,10 @@
     {
       "a": "Yes, but not much: 15 to 45 mg depending on size and flavor \u2014 a plain iced chai is 20 mg at small, 25 at medium and 35 at large, and a hot chai runs 25 to 45 mg.",
       "q": "Does Dutch Bros chai have caffeine?"
+    },
+    {
+      "a": "Lemonades, sodas, smoothies and shakes all carry 0 mg of caffeine.",
+      "q": "Which Dutch Bros drinks have no caffeine?"
     }
   ],
   "footerStyle": "guide",
@@ -117,7 +121,7 @@
     {
       "blocks": [
         {
-          "p": "Every drink below, every size, from the published figures. Sodas, lemonades, smoothies and shakes are 0 mg in all sizes."
+          "p": "All 288 drink entries below, at their published sizes, from the official guide figures. Food and toppings are excluded. Sodas, lemonades, smoothies and shakes are 0 mg in all sizes."
         },
         {
           "table": {
@@ -1860,10 +1864,10 @@
           }
         },
         {
-          "p": "Rebel caffeine rises with size \u2014 roughly 35 to 40 mg per step on the flavored Rebels \u2014 while chai stays low, 15 to 45 mg no matter the flavor. To compare any of these against calories, sugar and protein, use the <a href=\"/\">Dutch Bros calorie calculator</a>."
+          "p": "Rebel caffeine rises with size \u2014 roughly 35 to 40 mg per step on the flavored Rebels \u2014 while chai stays low, 15 to 45 mg no matter the flavor. To compare any of these against calories, sugar and protein, use the <a href=\"/\">Dutch Bros calorie calculator</a>. For the lightest high-caffeine orders, see the <a href=\"/low-calorie-drinks/\">lowest-calorie Dutch Bros drinks</a>; for protein coffee numbers, see <a href=\"/protein-milk/\">Dutch Bros protein milk</a>; and for calories across all 305 menu entries, see <a href=\"/menu-calories/\">Dutch Bros menu calories</a>."
         }
       ],
-      "h2": "Caffeine in every Dutch Bros drink"
+      "h2": "Caffeine in 288 Dutch Bros drink entries"
     },
     {
       "callout": "<strong>Most caffeine, fewest calories:</strong> Nitro Cold Brew, 295 mg for 20 calories and no sugar. An Americano gives 96 mg for 10 calories. If caffeine per calorie is the goal, those two are the whole shortlist."
@@ -1883,30 +1887,30 @@
       "faq": true
     }
   ],
-  "h1": "Dutch Bros Caffeine in Every Drink",
+  "h1": "Dutch Bros Caffeine by Drink and Size",
   "hasNav": true,
   "image": {
     "alt": "Cold brew coffee with ice in a tall glass and a small espresso cup",
     "src": "/dutch-bros-caffeine.jpg"
   },
-  "intro": "Caffeine at Dutch Bros comes from the espresso shots, the cold brew, the chai concentrate or the Rebel base \u2014 and the same drink can swing from 0 mg to 440 mg depending on what you order. Here is every drink, every size, from the published figures.",
-  "lastmod": "2026-12-05",
+  "intro": "Caffeine at Dutch Bros comes from the espresso shots, the cold brew, the chai concentrate or the Rebel base \u2014 and the same drink can swing from 0 mg to 440 mg depending on what you order. Here are all 288 drink entries in the calculator, at their published sizes; the 11 food items and 6 toppings are not in this table.",
+  "lastmod": "2026-12-25",
   "priority": 0.8,
   "seo": {
     "canonical": "https://dutchbroscaloriecalculators.com/caffeine/",
-    "description": "How much caffeine is in a Dutch Bros drink? From 0 mg in lemonades to 440 mg in a large 911 Freeze \u2014 every drink, every size.",
-    "ogDescription": "How much caffeine is in a Dutch Bros drink? From 0 mg in lemonades to 440 mg in a large 911 Freeze \u2014 every drink, every size.",
+    "description": "Dutch Bros caffeine for 288 drink entries by size, from 0 mg to 440 mg in a large 911 Freeze. Food and toppings are excluded.",
+    "ogDescription": "Dutch Bros caffeine for 288 drink entries by size, from 0 mg to 440 mg in a large 911 Freeze. Food and toppings are excluded.",
     "ogImage": "https://dutchbroscaloriecalculators.com/dutch-bros-caffeine.jpg",
     "ogImageHeight": "800",
     "ogImageWidth": "1200",
-    "ogTitle": "Dutch Bros Caffeine (2026)",
+    "ogTitle": "Dutch Bros Caffeine (2026) \u2014 0 to 440 mg by Drink",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/caffeine/",
-    "title": "Dutch Bros Caffeine (2026) \u2014 Caffeine in Every Drink",
+    "title": "Dutch Bros Caffeine (2026) \u2014 0 to 440 mg by Drink",
     "twitterCard": "summary_large_image",
-    "twitterDescription": "How much caffeine is in a Dutch Bros drink? From 0 mg in lemonades to 440 mg in a large 911 Freeze \u2014 every drink, every size.",
+    "twitterDescription": "Dutch Bros caffeine for 288 drink entries by size, from 0 mg to 440 mg in a large 911 Freeze. Food and toppings are excluded.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-caffeine.jpg",
-    "twitterTitle": "Dutch Bros Caffeine (2026)"
+    "twitterTitle": "Dutch Bros Caffeine (2026) \u2014 0 to 440 mg by Drink"
   },
   "slug": "caffeine",
   "type": "guide",

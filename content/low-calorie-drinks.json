@@ -6,19 +6,19 @@
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
-    "title": "Low Calorie Dutch Bros Drinks (2026) \u2014 31 at 70 Cal or Less",
+    "title": "Low Calorie Dutch Bros Drinks (2026) — 31 at 70 Cal or Less",
     "description": "31 Dutch Bros drink entries at 70 calories or less, ranked by lightest size. Plain teas and Zero Sugar Strawberry Soda are 0; see how to order lighter.",
     "canonical": "https://dutchbroscaloriecalculators.com/low-calorie-drinks/",
-    "ogTitle": "Low Calorie Dutch Bros Drinks (2026) \u2014 31 at 70 Cal or Less",
-    "ogDescription": "All 31 Dutch Bros drink entries whose lightest size is 70 calories or less \u2014 plus how to order any drink lighter.",
+    "ogTitle": "Low Calorie Dutch Bros Drinks (2026) — 31 at 70 Cal or Less",
+    "ogDescription": "All 31 Dutch Bros drink entries whose lightest size is 70 calories or less — plus how to order any drink lighter.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/low-calorie-drinks/",
     "ogImage": "https://dutchbroscaloriecalculators.com/low-calorie-dutch-bros-drinks.jpg",
     "ogImageWidth": "1200",
     "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
-    "twitterTitle": "Low Calorie Dutch Bros Drinks (2026) \u2014 31 at 70 Cal or Less",
-    "twitterDescription": "All 31 Dutch Bros drink entries whose lightest size is 70 calories or less \u2014 plus how to order any drink lighter.",
+    "twitterTitle": "Low Calorie Dutch Bros Drinks (2026) — 31 at 70 Cal or Less",
+    "twitterDescription": "All 31 Dutch Bros drink entries whose lightest size is 70 calories or less — plus how to order any drink lighter.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/low-calorie-dutch-bros-drinks.jpg"
   },
   "image": {
@@ -267,7 +267,141 @@
           }
         },
         {
-          "p": "Two things stand out. A blended zero-sugar Rebel delivers 55 to 115 mg of caffeine for five to ten calories, which competes directly with black coffee on the numbers while tasting nothing like it. And the gap between a plain iced latte and a Dutch Fave is almost entirely syrup and cream: 120 calories against 280, for the same shot of espresso underneath. For caffeine across the menu, see <a href=\"/caffeine/\">Dutch Bros caffeine by drink and size</a>."
+          "p": "Two things stand out. A medium zero-sugar Rebel is 10 calories whether iced (114–115 mg caffeine) or blended (80–85 mg), so it competes directly with black coffee on calories while tasting nothing like it. And a small plain iced latte is 120 calories against 280 for a small iced Caramelizer — the syrup-and-cream build, not the espresso, creates most of the gap. For caffeine across the menu, see <a href=\"/caffeine/\">Dutch Bros caffeine by drink and size</a>."
+        }
+      ]
+    },
+    {
+      "h2": "Best low-calorie Dutch Bros order by drink type",
+      "blocks": [
+        {
+          "p": "A lightest-size list can mislead if you normally order a medium. This is the realistic medium-size picture by category, using the published standard builds. Chai and lemonade are the honest exceptions: neither has a published standard build under 100 calories."
+        },
+        {
+          "table": {
+            "headers": [
+              "Drink type",
+              "Lightest medium order",
+              "Calories",
+              "Sugar",
+              "Caffeine"
+            ],
+            "rows": [
+              [
+                "Black coffee",
+                "Americano (hot or iced)",
+                "10",
+                "0 g",
+                "96 mg"
+              ],
+              [
+                "Cold brew",
+                "Cold Brew",
+                "15",
+                "0 g",
+                "226 mg"
+              ],
+              [
+                "Milky coffee",
+                "Latte (Iced) — small is 120",
+                "190",
+                "18 g",
+                "95 mg"
+              ],
+              [
+                "Rebel",
+                "Zero Sugar Double Rainbro / Peach Vanilla / Strawberry / Tigers Blood (Iced or Blended)",
+                "10",
+                "0 g",
+                "80–115 mg"
+              ],
+              [
+                "Myst",
+                "Plain Myst or sugar-free-flavoured Myst",
+                "20",
+                "3 g",
+                "95 mg"
+              ],
+              [
+                "Tea",
+                "Plain tea or Zero Sugar Strawberry Tea",
+                "0",
+                "0 g",
+                "0–50 mg"
+              ],
+              [
+                "Soda",
+                "Zero Sugar Strawberry Soda",
+                "0",
+                "0 g",
+                "0 mg"
+              ],
+              [
+                "Chai",
+                "Chai (Iced) — small is 160",
+                "230",
+                "41 g",
+                "25 mg"
+              ],
+              [
+                "Lemonade",
+                "OG Gummy Bear / Passion Fruit / Strawberry / Tigers Blood / Tropical Lemonade (Iced) — small is 180",
+                "230",
+                "54 g",
+                "0 mg"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "So the lightest practical under-100 choices are black coffee, cold brew, zero-sugar Rebels, Myst, plain or zero-sugar tea and Zero Sugar Strawberry Soda. If you want milk, chai or lemonade, the calorie floor rises sharply; ordering the small is the reliable cut, not hoping a flavour swap will turn a 230-calorie medium into a light drink."
+        }
+      ]
+    },
+    {
+      "h2": "Sugar-free does not always mean low-calorie",
+      "blocks": [
+        {
+          "p": "This is the biggest trap in the cluster. On Rebels and teas, the zero-sugar version removes almost everything: a medium iced Double Rainbro Rebel falls from 240 calories and 58 g sugar to 10 calories and 0 g sugar. On milky coffee, the published zero-sugar-added build can carry more fat, and sometimes more calories, than the regular drink."
+        },
+        {
+          "table": {
+            "headers": [
+              "Medium iced drink",
+              "Regular",
+              "Zero Sugar Added",
+              "Calorie change"
+            ],
+            "rows": [
+              [
+                "911",
+                "350 cal / 50 g sugar / 13 g fat",
+                "210 cal / 6 g sugar / 16 g fat",
+                "−140"
+              ],
+              [
+                "Golden Eagle",
+                "460 cal / 39 g sugar / 27 g fat",
+                "370 cal / 9 g sugar / 27 g fat",
+                "−90"
+              ],
+              [
+                "Caramelizer",
+                "400 cal / 57 g sugar / 10 g fat",
+                "430 cal / 9 g sugar / 27 g fat",
+                "+30"
+              ],
+              [
+                "Mocha",
+                "310 cal / 39 g sugar / 11 g fat",
+                "410 cal / 8 g sugar / 24 g fat",
+                "+100"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The sugar falls in every row; the calories do not. If sugar is your goal, the zero-sugar-added build wins. If calories are your goal, check the whole build — especially the milk and fat — instead of trusting the words sugar-free. The flavour list itself lives on the <a href=\"/sugar-free-flavors/\">sugar free flavors page</a>, and the wider menu detail is on the <a href=\"/sugar-free/\">sugar free menu page</a>; this page stays on the calorie decision."
         }
       ]
     },
@@ -275,10 +409,10 @@
       "h2": "Low calorie Dutch Bros coffee",
       "blocks": [
         {
-          "p": "If you want coffee specifically, the lightest orders are the Americano and Cold Brew (10 calories, small), then Nitro Cold Brew (20 calories, 295 mg caffeine \u2014 the most caffeine for the fewest calories on the whole menu). A small iced latte at 120 calories is the lightest milky coffee; it is the same espresso as the Dutch Faves, without the syrup and cream that push a small Caramelizer to 280 calories."
+          "p": "If you want coffee specifically, a medium Americano is 10 calories and a medium Cold Brew is 15; Nitro Cold Brew is 20 calories with 295 mg caffeine. Cream changes the drink more than the coffee does: a medium Cold Brew with Cream is 80 calories (+65), and a medium Americano with Cream is also 80 (+70)."
         },
         {
-          "p": "Hot coffee drinkers should watch the cup: a hot drink tops out at 20 oz for a large, while a large iced drink is 32 oz \u2014 60% more liquid behind the same word. That is why a large iced drink almost always outranks its hot version on calories."
+          "p": "For milky coffee, a small iced latte is 120 calories and a medium is 190. Do not assume a plant-milk swap automatically saves calories: the published medium Oat Milk Latte (Iced) is 230 calories with 4 g sugar, against 190 calories and 18 g sugar for the regular iced latte. It is the lower-sugar choice, not the lower-calorie one. Hot drinks also use smaller cups than iced drinks — a large hot is 20 oz against 32 oz for a large iced — so compare the published size figures, not just the size name."
         }
       ]
     },
@@ -286,13 +420,59 @@
       "h2": "How to order a lighter Dutch Bros drink",
       "blocks": [
         {
-          "p": "<strong>Sugar-free syrup, please.</strong> Dutch Bros lists <a href=\"/sugar-free-flavors/\">12 sugar free flavors</a> that swap at no extra cost \u2014 where your flavor is on that list, it is the biggest single cut available. Blue raspberry, blackberry, passion fruit and lime have no sugar-free version. <strong>Swap the milk:</strong> almond milk is the lightest option; switching a breve drink to almond milk is usually the largest calorie cut on any espresso order. <strong>Half sweet</strong> roughly halves the syrup. <strong>Skip the <a href=\"/soft-top-calories/\">Soft Top</a></strong> \u2014 two scoops add 100 calories. And <strong>order a small instead of a medium</strong>: that alone saves 120 calories on a Caramelizer and 200 on a Freeze."
+          "p": "Use the move that matches the drink. The published figures show where the real savings are — and where a supposed light swap does the opposite."
         },
         {
-          "p": "One trap: sugar-free does not mean low-calorie. A sugar-free breve with Soft Top still carries the fat from half-and-half. If calories are the goal, change the milk. If sugar is the goal, change the syrup. If both matter, change both and skip the topping. See the full <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a> for the details."
+          "table": {
+            "headers": [
+              "Ordering move",
+              "Published example",
+              "Calorie change"
+            ],
+            "rows": [
+              [
+                "Regular Rebel → zero-sugar Rebel",
+                "Medium iced Double Rainbro: 240 → 10",
+                "−230"
+              ],
+              [
+                "Regular blended Rebel → zero-sugar blended",
+                "Medium Double Rainbro Blended: 430 → 10",
+                "−420"
+              ],
+              [
+                "Medium → small",
+                "Iced Latte: 190 → 120; Iced Chai: 230 → 160; Iced Golden Eagle: 460 → 320",
+                "−70 to −140"
+              ],
+              [
+                "Skip Soft Top",
+                "Two scoops on their own",
+                "−100"
+              ],
+              [
+                "Skip cream",
+                "Medium Cold Brew with Cream 80 → plain Cold Brew 15",
+                "−65"
+              ],
+              [
+                "Regular latte → oat milk latte",
+                "Medium iced: 190 → 230 (sugar 18 g → 4 g)",
+                "+40"
+              ],
+              [
+                "Regular Caramelizer → Zero Sugar Added",
+                "Medium iced: 400 → 430 (sugar 57 g → 9 g)",
+                "+30"
+              ]
+            ]
+          }
         },
         {
-          "p": "To check any drink before you order, use the <a href=\"/\">Dutch Bros calorie calculator</a> \u2014 pick the drink and size and the calories, sugar, caffeine and protein update instantly."
+          "p": "Dutch Bros lists <a href=\"/sugar-free-flavors/\">12 sugar free flavors</a> that swap at no extra cost; blue raspberry, blackberry, passion fruit and lime have no sugar-free version. That swap is decisive on a Rebel or tea, but the coffee examples above show why it is not a universal calorie cut. Half-sweet is not a published standard build in the guide data used here, so any saving from it should be treated as an estimate, not a printed figure. For the topping itself, see <a href=\"/soft-top-calories/\">Soft Top calories</a>; for sugar-first ordering, see the <a href=\"/sugar-free/\">Dutch Bros sugar free menu</a>."
+        },
+        {
+          "p": "To check any drink before you order, use the <a href=\"/\">Dutch Bros calorie calculator</a> — pick the drink and size and the calories, sugar, caffeine and protein update instantly."
         }
       ]
     },
@@ -316,6 +496,10 @@
     {
       "q": "What can I order at Dutch Bros on keto?",
       "a": "An Americano, nitro or black cold brew, a zero-sugar Rebel, or a breve latte built with sugar-free syrup. Skip lemonades, sodas, shakes, smoothies and Freezes."
+    },
+    {
+      "q": "Is a sugar-free Dutch Bros drink always low in calories?",
+      "a": "No. A medium zero-sugar Rebel is 10 calories, but a medium Zero Sugar Added Caramelizer (Iced) is 430 calories against 400 for the regular version, and a medium Zero Sugar Added Mocha (Iced) is 410 against 310. Sugar falls sharply in both; fat and the milk build decide the calories."
     }
   ],
   "faqSchema": [
@@ -334,6 +518,10 @@
     {
       "q": "What can I order at Dutch Bros on keto?",
       "a": "An Americano, nitro or black cold brew, a zero-sugar Rebel, or a breve latte built with sugar-free syrup. Skip lemonades, sodas, shakes, smoothies and Freezes."
+    },
+    {
+      "q": "Is a sugar-free Dutch Bros drink always low in calories?",
+      "a": "No. A medium zero-sugar Rebel is 10 calories, but a medium Zero Sugar Added Caramelizer (Iced) is 430 calories against 400 for the regular version, and a medium Zero Sugar Added Mocha (Iced) is 410 against 310. Sugar falls sharply in both; fat and the milk build decide the calories."
     }
   ],
   "faqHeading": "Frequently asked questions",

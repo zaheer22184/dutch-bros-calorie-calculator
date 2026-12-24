@@ -5,7 +5,7 @@
   "css": "guide-callout",
   "priority": 0.8,
   "hasNav": true,
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-25",
   "seo": {
     "title": "Dutch Bros Macro Calculator (2026) \u2014 Protein, Carbs & Fat",
     "description": "Dutch Bros macros by drink and size: protein, carbs and fat for the full menu, from the official October 2026 guide.",
@@ -207,7 +207,7 @@
       "h2": "How Dutch Bros macros work",
       "blocks": [
         {
-          "p": "Three things decide a drink\u2019s macros. The <strong>milk</strong> sets the protein and fat: breve (half-and-half) is the richest, whole milk sits in the middle, and almond or oat milk is the lightest. The <strong>syrup and sauce</strong> set the carbs and sugar \u2014 a large freeze can carry more than 150 g of carbs from syrup and ice cream base alone. And the <strong>protein milk</strong> adds protein without adding much sugar: the medium iced Protein Latte carries 26 g of protein for 220 calories, against 16 g for a plain iced latte at 230."
+          "p": "Three things decide a drink\u2019s macros. The <strong>milk</strong> sets the protein and fat: breve (half-and-half) is the richest, whole milk sits in the middle, and almond or oat milk is the lightest. The <strong>syrup and sauce</strong> set the carbs and sugar \u2014 a large freeze can carry more than 150 g of carbs from syrup and ice cream base alone. And the <strong><a href=\"/protein-milk/\">Dutch Bros protein milk</a></strong> adds protein without adding much sugar: the medium iced Protein Latte carries 26 g of protein for 220 calories, against 13 g for a plain medium iced latte at 190 calories."
         },
         {
           "p": "The calculator on the <a href=\"/\">homepage</a> now shows carbs and fat for every drink and size, and adds them into your order total \u2014 so you can build a whole order and see the macros before you drive to the window."

@@ -2,7 +2,7 @@
   "slug": "protein-milk",
   "url": "/protein-milk/",
   "type": "guide",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-25",
   "changefreq": "monthly",
   "priority": 0.8,
   "seo": {
@@ -10,7 +10,7 @@
     "description": "Dutch Bros protein milk nutrition: protein lattes carry up to 42 g of protein. See all eight protein drinks by size, hot and iced.",
     "canonical": "https://dutchbroscaloriecalculators.com/protein-milk/",
     "ogTitle": "Dutch Bros Protein Milk (2026)",
-    "ogDescription": "Dutch Bros protein lattes carry 11\u201327 g of protein. See the full nutrition by size.",
+    "ogDescription": "Dutch Bros protein coffee carries 11\u201342 g of protein by build and size. A medium iced Protein Latte is 26 g for 220 calories.",
     "ogType": "website",
     "ogUrl": "https://dutchbroscaloriecalculators.com/protein-milk/",
     "ogImage": "https://dutchbroscaloriecalculators.com/dutch-bros-protein-milk.jpg",
@@ -18,7 +18,7 @@
     "ogImageHeight": "800",
     "twitterCard": "summary_large_image",
     "twitterTitle": "Dutch Bros Protein Milk (2026)",
-    "twitterDescription": "Dutch Bros protein lattes carry 11\u201327 g of protein. See the full nutrition by size.",
+    "twitterDescription": "Dutch Bros protein coffee carries 11\u201342 g of protein by build and size. A medium iced Protein Latte is 26 g for 220 calories.",
     "twitterImage": "https://dutchbroscaloriecalculators.com/dutch-bros-protein-milk.jpg"
   },
   "image": {
@@ -27,14 +27,14 @@
   },
   "h1": "Dutch Bros Protein Milk &amp; Protein Coffee",
   "breadcrumb": "Protein Milk",
-  "intro": "Protein coffee is the newest category on the Dutch Bros board \u2014 built for people tracking macros rather than just calories. Here is the full nutrition.",
+  "intro": "A medium iced Dutch Bros Protein Latte has <strong>26 g of protein for 220 calories</strong> and 15 g of sugar. Across all eight protein coffee builds, hot and iced, protein runs from 11 g to 42 g by size \u2014 every figure below is from the official Dutch Bros nutrition guide (October 30, 2026).",
   "hasNav": true,
   "groups": [
     {
       "h2": "Dutch Bros protein milk nutrition facts",
       "blocks": [
         {
-          "p": "<strong>Dutch Bros protein milk</strong> is the protein milk used in the protein latte builds. The eight protein drinks with published figures are:"
+          "p": "<strong>Dutch Bros protein milk</strong> is the milk used in the protein coffee builds. Dutch Bros does not publish a standalone nutrition label for the protein milk itself in its official guide, so the honest numbers are for the finished drinks: eight protein builds, each hot and iced, with published figures:"
         },
         {
           "table": {
@@ -449,7 +449,7 @@
           "p": "One allergen note worth knowing: most protein drinks list milk only \u2014 the exception is the Hopscotch Zero Sugar Added builds, which also list soy. If soy is an issue, check the guide\u2019s allergen column before ordering a protein build."
         },
         {
-          "p": "To compare these against any other drink, use the <a href=\"/\">Dutch Bros calorie calculator</a> \u2014 the protein lattes are listed under the Protein Coffee category with calories, sugar, caffeine and protein by size."
+          "p": "For protein, carbs and fat rankings across the whole menu, see the <a href=\"/macro-calculator/\">Dutch Bros macro calculator</a>. To compare these against any other drink, use the <a href=\"/\">Dutch Bros calorie calculator</a> \u2014 the protein lattes are listed under the Protein Coffee category with calories, sugar, caffeine and protein by size."
         }
       ]
     },
@@ -464,7 +464,7 @@
     },
     {
       "q": "Does Dutch Bros protein milk have sugar?",
-      "a": "The Vanilla Zero Sugar Added Protein Latte has 8 g of sugar at small iced, 14 g at medium and 17 g at large. The Hopscotch Protein Latte is sweeter at 37 / 43 / 46 g."
+      "a": "Yes. The plain Protein Latte has 9 / 15 / 19 g of sugar iced by size (15 / 21 / 25 g hot). The lowest-sugar protein builds are the Zero Sugar Added ones: the Vanilla Zero Sugar Added Protein Latte has 8 / 14 / 17 g iced by size, and the Hopscotch Zero Sugar Added Protein Latte has 7 / 13 / 16 g. Flavored regular builds run much higher \u2014 the Hopscotch Protein Latte is 37 / 43 / 46 g iced."
     },
     {
       "q": "Do Dutch Bros protein drinks contain soy?",

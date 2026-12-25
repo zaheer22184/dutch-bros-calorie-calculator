@@ -440,6 +440,80 @@
       "callout": "<strong>Best ratio on the menu:</strong> twenty-six grams of protein for 220 calories and 15 g of sugar \u2014 the medium iced Protein Latte \u2014 is a genuinely strong ratio. Compare that with a medium iced Latte at 13 g of protein for 190 calories: the protein latte costs 30 more calories and delivers double the protein."
     },
     {
+      "h2": "Best protein per calorie — and the caffeine catch",
+      "blocks": [
+        {
+          "p": "Ranking the published figures by protein per 100 calories (our calculation from the official numbers above) splits the menu in two. The top of the ranking belongs to just two builds — the plain Protein Latte and the Vanilla Zero Sugar Added Protein Latte, both at roughly 11 g of protein or more per 100 calories at most sizes. The flavored regular builds sit far lower: a medium iced Hopscotch Protein Latte gives 23 g for 350 calories (6.6 g per 100 calories) with 43 g of sugar. The orders that win on each goal:"
+        },
+        {
+          "table": {
+            "headers": [
+              "Best for",
+              "Order",
+              "Protein",
+              "Calories",
+              "Sugar",
+              "Caffeine",
+              "Protein per 100 cal"
+            ],
+            "rows": [
+              [
+                "Best protein per calorie",
+                "Protein Latte, medium iced (small hot is identical)",
+                "26 g",
+                "220",
+                "15 g",
+                "95 mg",
+                "11.8 g"
+              ],
+              [
+                "Flavored, lower sugar",
+                "Vanilla Zero Sugar Added Protein Latte, medium iced",
+                "23 g",
+                "200",
+                "14 g",
+                "95 mg",
+                "11.5 g"
+              ],
+              [
+                "Most protein at 95 mg caffeine",
+                "Protein Latte, medium hot",
+                "36 g",
+                "310",
+                "21 g",
+                "95 mg",
+                "11.6 g"
+              ],
+              [
+                "Most protein overall",
+                "Protein Latte, large hot",
+                "42 g",
+                "360",
+                "25 g",
+                "190 mg",
+                "11.7 g"
+              ],
+              [
+                "Lightest protein order",
+                "Vanilla Zero Sugar Added Protein Latte, small iced",
+                "13 g",
+                "120",
+                "8 g",
+                "95 mg",
+                "10.8 g"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "<strong>Caffeine is the catch when you upsize.</strong> Every small and medium protein build in the guide lists 95 mg of caffeine, and every large lists 190 mg. Going from a medium to a large iced Protein Latte adds only 6 g of protein (26 g to 32 g) for 60 more calories, but doubles the caffeine. If you want more protein without that jump, the medium hot Protein Latte reaches 36 g at the same 95 mg — the most protein of any build at that caffeine level."
+        },
+        {
+          "p": "<strong>“Zero Sugar Added” does not mean zero sugar.</strong> Those builds still list 7–23 g of sugar in the guide. The lowest-sugar protein orders are the small iced Hopscotch Zero Sugar Added builds at 7 g, but they carry only 11–12 g of protein for 200–210 calories; the small iced Vanilla Zero Sugar Added Protein Latte is the better trade at 8 g of sugar, 13 g of protein and 120 calories. To get these numbers, order the exact build by name, size and temperature — for example “medium iced Protein Latte” or “medium iced Vanilla Zero Sugar Added Protein Latte” — because the regular flavored version of the same drink is a different row in the table above."
+        }
+      ]
+    },
+    {
       "h2": "Which protein latte should you order?",
       "blocks": [
         {
